@@ -3,7 +3,7 @@
   "isRoot": true,
   "tools": {
     "fosrest.tool": {
-      "version": "0.3.1",
+      "version": "0.3.2",
       "commands": [
         "fosrest"
       ],
