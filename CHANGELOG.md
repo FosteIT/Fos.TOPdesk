@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 - unreleased
+## 0.1.0
 
 The first version as a repository of its own. It was `Fos.TOPdesk` in FosRest.Modules.
 

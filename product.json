@@ -12,6 +12,7 @@
   "description": "PowerShell cmdlets and a .NET client to work with your TOPdesk's data - incidents, changes, persons, operators, assets, reservations and more - from scripts and applications. Fos.TOPdesk is developed with the TOPdesk API. It is not made, endorsed or supported by TOPdesk.",
   "projectUri": "https://github.com/FosteIT/Fos.TOPdesk",
   "licenseUri": "https://github.com/FosteIT/Fos.TOPdesk/blob/main/LICENSE",
+  "license": "MIT",
   "releaseNotes": "https://github.com/FosteIT/Fos.TOPdesk/blob/main/CHANGELOG.md",
   "tags": ["TOPdesk", "ITSM", "ServiceDesk", "Helpdesk", "ESM"],
   // The cmdlets' objects have the models' PascalCase names (operator.name is Operator.Name - PowerShell ignores case, so

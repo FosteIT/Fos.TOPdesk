@@ -197,3 +197,5 @@ finally {
 $failed = @($results | Where-Object Status -eq 'Failed')
 Write-Host ("{0} write cmdlet(s): {1} passed, {2} failed." -f $results.Count, ($results.Count - $failed.Count), $failed.Count) -ForegroundColor $(if ($failed.Count) { 'Red' } else { 'Green' })
 $results
+# For a workflow: a failed write fails the script.
+if ($failed.Count) { exit 1 }

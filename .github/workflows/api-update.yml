@@ -1,0 +1,22 @@
+# Every weekday morning: has TOPdesk changed an API? If so, a pull request with the rebuilt module and what changed for
+# callers (docs/updating-and-releasing.md). Merging it releases. Run it by hand from the Actions tab too.
+name: API update
+
+on:
+  schedule:
+    - cron: '17 5 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: api-update
+
+jobs:
+  update:
+    uses: FosteIT/FosRest/.github/workflows/family-update.yml@v0.3.1
+    with:
+      fetch: ./Get-TOPdeskApis.ps1 -Force
+      tests: ./tests/Test-FosTOPdeskWrites.ps1

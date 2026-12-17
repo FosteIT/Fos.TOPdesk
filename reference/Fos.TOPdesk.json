@@ -19551,5 +19551,4498 @@
         }
       }
     }
+  },
+  "models": {
+    "ActivityStatus": {
+      "properties": {
+        "Activity": "String",
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "AuthorizationActivity": "String",
+        "DefaultFor": "List<String>",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ActivityTemplate": {
+      "properties": {
+        "ActivityType": "String",
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "Id": "String",
+        "Number": "String",
+        "PlannedForPhase": "String"
+      }
+    },
+    "AddressDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AddressMemo": "String",
+        "AddressType": "String",
+        "City": "String",
+        "Country": "ReservationsSearchlistDto",
+        "County": "String",
+        "Number": "String",
+        "Postcode": "String",
+        "Street": "String"
+      }
+    },
+    "ArchivePersonGroupResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "ArchivingReason": "ArchivePersonGroupResponseArchivingReason",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ArchivePersonGroupResponseArchivingReason": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Description": "String",
+        "Id": "String"
+      }
+    },
+    "AssetData": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "AssetStatus": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "AssetTemplateStructure": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Required": "List<String>",
+        "Tabs": "List<TemplateTab>"
+      }
+    },
+    "AssetsAction": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "AssetsBranch": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Name": "String",
+        "Specification": "String"
+      }
+    },
+    "AssetsLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Name": "String",
+        "RoomNumber": "String",
+        "Specification": "String"
+      }
+    },
+    "AssetsOperator": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DynamicName": "String",
+        "Id": "String"
+      }
+    },
+    "AssignedPermissionDtoV2": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "PermissionId": "String"
+      }
+    },
+    "AssigneeDetailsIncludingNames": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "GroupId": "String",
+        "GroupName": "String",
+        "Id": "String",
+        "Name": "String",
+        "Type": "String"
+      }
+    },
+    "AssigneeGroup": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "Type": "String"
+      }
+    },
+    "AssignmentLinkResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "AssetsBranch",
+        "LinkedObjectType": "String",
+        "Links": "List<LinkResponse>",
+        "Location": "AssetsLocation",
+        "Person": "Person",
+        "PersonGroup": "PersonGroup"
+      }
+    },
+    "AttentionV2Dto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Comment": "String",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "AuthorizableChangeDetails": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Benefit": "NameIdPair",
+        "BriefDescription": "String",
+        "Category": "NameIdPair",
+        "ChangeType": "String",
+        "CreationDate": "DateTimeOffset?",
+        "Emergency": "Boolean?",
+        "Id": "String",
+        "Impact": "NameIdPair",
+        "Location": "ChangeLocation",
+        "Milestone": "NameIdPair",
+        "ModificationDate": "DateTimeOffset?",
+        "Number": "String",
+        "Object": "ConfigurationObject",
+        "OrderedItems": "String",
+        "PossibleActions": "List<String>",
+        "Priority": "NameIdPair",
+        "ProcessingStatus": "String",
+        "ProcessingStatusPlan": "List<ProcessingStatusPlanEntry>",
+        "ProcessingStatusTransitions": "List<ProcessingStatusTransition>",
+        "ProgressTrail": "String",
+        "Request": "String",
+        "RequestDate": "DateTimeOffset?",
+        "Requester": "NameIdPair",
+        "Requests": "String",
+        "Status": "NameIdPair",
+        "Subcategory": "NameIdPair",
+        "Type": "NameIdPair",
+        "Version": "NameIdPair"
+      }
+    },
+    "AvatarDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Image": "String",
+        "Initials": "String",
+        "MimeType": "String"
+      }
+    },
+    "BasicBranch": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "BasicBulkItem": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "Template": "BasicBulkItemTemplate"
+      }
+    },
+    "BasicBulkItemTemplate": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Icon": "String",
+        "Name": "String"
+      }
+    },
+    "BasicLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "BasicStockWithAssignmentInfo": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "BasicBranch",
+        "Icon": "String",
+        "Id": "String",
+        "Location": "BasicLocation",
+        "Name": "String"
+      }
+    },
+    "BasicTargetData": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Icon": "String",
+        "Id": "String",
+        "Name": "String",
+        "Type": "String"
+      }
+    },
+    "BirthDetailsDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CountryOfOrigin": "ReservationsSearchlistDto",
+        "DateOfBirth": "DateTimeOffset?",
+        "Nationality": "ReservationsSearchlistDto",
+        "PlaceOfBirth": "String"
+      }
+    },
+    "BranchAttachmentDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Description": "String",
+        "DownloadUrl": "String",
+        "FileName": "String",
+        "Id": "String",
+        "Size": "Int64?",
+        "UploadDate": "DateTimeOffset?",
+        "Uploader": "ReservationsSearchlistDto"
+      }
+    },
+    "BranchDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ClientReferenceNumber": "String",
+        "ExtraA": "ReservationsSearchlistDto",
+        "ExtraB": "ReservationsSearchlistDto",
+        "Id": "String",
+        "Name": "String",
+        "TimeZone": "String"
+      }
+    },
+    "BranchRealEstateDto": {
+      "properties": {
+        "AcquisitionPrice": "Double?",
+        "AcquisitionYear": "Int32?",
+        "AdditionalProperties": "JsonObject",
+        "AnnualDepreciation": "Double?",
+        "BuildingLevelEPC": "ReservationsSearchlistDto",
+        "ConstructionYear": "Int32?",
+        "DepreciationPeriod": "Int32?",
+        "DesignatedUse": "ReservationsSearchlistDto",
+        "EnergyPerformance": "ReservationsSearchlistDto",
+        "EnergyPerformanceMeasurementDate": "DateTimeOffset?",
+        "EnvironmentalImpact": "ReservationsSearchlistDto",
+        "EnvironmentalImpactMeasurementDate": "DateTimeOffset?",
+        "LandValue": "Double?",
+        "LandValueSurveyDate": "DateTimeOffset?",
+        "LiquidationValue": "Double?",
+        "LiquidationValueSurveyDate": "DateTimeOffset?",
+        "ListedBuilding": "ReservationsSearchlistDto",
+        "MarketValue": "Double?",
+        "MarketValueSurveyDate": "DateTimeOffset?",
+        "OwnerEmail": "String",
+        "OwnerMobile": "String",
+        "OwnerName": "String",
+        "OwnerTelephone": "String",
+        "PropertyValuation": "Double?",
+        "RebuildingValue": "Double?",
+        "RebuildingValueSurveyDate": "DateTimeOffset?",
+        "RegistryReference": "String",
+        "RentalValue": "Double?",
+        "RentalValueSurveyDate": "DateTimeOffset?",
+        "ResidualValue": "Double?",
+        "TotalAcquisitionCost": "Double?"
+      }
+    },
+    "BranchV2Dto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ClientReferenceNumber": "String",
+        "Id": "String",
+        "Name": "String",
+        "PhoneNumber": "String"
+      }
+    },
+    "BulkLinkResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Results": "List<LinkResponse>"
+      }
+    },
+    "CalendarDetails": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "Category": "NameIdPair",
+        "CurrentState": "String",
+        "EndDate": "DateTimeOffset?",
+        "Number": "String",
+        "ProgressTrail": "String",
+        "Request": "String",
+        "Requests": "String",
+        "StartDate": "DateTimeOffset?",
+        "Status": "NameIdPair",
+        "SubCategory": "NameIdPair"
+      }
+    },
+    "Caller": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "IncidentBranch",
+        "BudgetHolder": "Searchlist",
+        "Department": "Searchlist",
+        "DynamicName": "String",
+        "Email": "String",
+        "Id": "String",
+        "MobileNumber": "String",
+        "PhoneNumber": "String"
+      }
+    },
+    "CallerBlockReadDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "ReservationsSearchlistDto",
+        "BranchExtraA": "ReservationsSearchlistDto",
+        "BranchExtraB": "ReservationsSearchlistDto",
+        "BudgetHolder": "ReservationsSearchlistDto",
+        "Department": "ReservationsSearchlistDto",
+        "Email": "String",
+        "Id": "String",
+        "Location": "ReservationsSearchlistDto",
+        "MobileNumber": "String",
+        "Name": "String",
+        "PersonExtraA": "ReservationsSearchlistDto",
+        "PersonExtraB": "ReservationsSearchlistDto",
+        "PhoneNumber": "String"
+      }
+    },
+    "Canceled": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CancelDate": "DateTimeOffset?"
+      }
+    },
+    "CapabilityDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ArchiveReasonId": "String",
+        "Archived": "Boolean?",
+        "Etag": "String",
+        "InUse": "Boolean?",
+        "Inheritance": "Inheritance",
+        "Name": "String",
+        "Unid": "String"
+      }
+    },
+    "CardType": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DisplayName": "String",
+        "Fields": "List<Field>",
+        "Key": "String",
+        "Operations": "CardTypeOperations",
+        "Permissions": "ImportPermissions"
+      }
+    },
+    "CardTypeOperations": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archive": "String",
+        "Create": "String",
+        "GetList": "String",
+        "Modify": "String",
+        "Open": "String"
+      }
+    },
+    "CardTypes": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CardTypesValue": "List<CardType>"
+      }
+    },
+    "Category": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Modules": "CategoryModules",
+        "Name": "String",
+        "Parent": "CategoryParent",
+        "Translations": "List<CategoryTranslation>"
+      }
+    },
+    "CategoryModules": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Changes": "Boolean?",
+        "Incidents": "Boolean?",
+        "Operations": "Boolean?",
+        "Problems": "Boolean?",
+        "Projects": "Boolean?",
+        "Services": "Boolean?"
+      }
+    },
+    "CategoryParent": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "CategoryTranslation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Locale": "String",
+        "Name": "String"
+      }
+    },
+    "ChangeActivityDetails": {
+      "properties": {
+        "ActivityType": "String",
+        "AdditionalProperties": "JsonObject",
+        "ApprovedDate": "DateTimeOffset?",
+        "Archived": "Boolean?",
+        "Assignee": "AssigneeDetailsIncludingNames",
+        "BriefDescription": "String",
+        "Category": "NameIdPair",
+        "Change": "ChangeActivityParent",
+        "CreationDate": "DateTimeOffset?",
+        "FinalDate": "DateTimeOffset?",
+        "Id": "String",
+        "LastModificationDate": "DateTimeOffset?",
+        "Number": "String",
+        "OptionalFields1": "ChangeOptionalFields",
+        "OptionalFields2": "ChangeOptionalFields",
+        "PlannedChangePhase": "String",
+        "PlannedFinalDate": "DateTimeOffset?",
+        "PlannedStartDate": "DateTimeOffset?",
+        "ProcessingStatus": "String",
+        "ProgressTrail": "String",
+        "RejectedDate": "DateTimeOffset?",
+        "RejectionReason": "NameIdPair",
+        "Requests": "String",
+        "ResolvedDate": "DateTimeOffset?",
+        "SkippedDate": "DateTimeOffset?",
+        "StartDate": "DateTimeOffset?",
+        "Status": "NameIdPair",
+        "Subcategory": "NameIdPair"
+      }
+    },
+    "ChangeActivityEntry": {
+      "properties": {
+        "ActivityType": "String",
+        "AdditionalProperties": "JsonObject",
+        "ApprovedDate": "DateTimeOffset?",
+        "ArchiveReason": "NameIdPair",
+        "Archived": "Boolean?",
+        "Assignee": "AssigneeDetailsIncludingNames",
+        "BriefDescription": "String",
+        "Category": "NameIdPair",
+        "Change": "ChangeActivityParent",
+        "Costs": "Double?",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "NameIdPair",
+        "CurrentPlanCosts": "Double?",
+        "CurrentPlanTimeSpent": "Int64?",
+        "ExternalNumber": "String",
+        "FinalDate": "DateTimeOffset?",
+        "Id": "String",
+        "LastModificationDate": "DateTimeOffset?",
+        "Modifier": "NameIdPair",
+        "Number": "String",
+        "OptionalFields1": "ChangeOptionalFields",
+        "OptionalFields2": "ChangeOptionalFields",
+        "OriginalPlanCosts": "Double?",
+        "OriginalPlanTimeSpent": "Int64?",
+        "PlannedChangePhase": "String",
+        "PlannedFinalDate": "DateTimeOffset?",
+        "PlannedStartDate": "DateTimeOffset?",
+        "ProcessingStatus": "String",
+        "RealizedCosts": "Double?",
+        "RejectedDate": "DateTimeOffset?",
+        "RejectionReason": "NameIdPair",
+        "RemainingCosts": "Double?",
+        "RemainingTimeSpent": "Int64?",
+        "SkippedDate": "DateTimeOffset?",
+        "SkippedReason": "NameIdPair",
+        "StartDate": "DateTimeOffset?",
+        "Status": "NameIdPair",
+        "Subcategory": "NameIdPair",
+        "Supplier": "NameIdPair",
+        "Template": "NameIdPair",
+        "TimeSpent": "Int64?"
+      }
+    },
+    "ChangeActivityParent": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Number": "String"
+      }
+    },
+    "ChangeBenefit": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Default": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ChangeCalendarEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "CardType": "String",
+        "CurrentState": "String",
+        "End": "DateTimeOffset?",
+        "Id": "String",
+        "Number": "String",
+        "Start": "DateTimeOffset?"
+      }
+    },
+    "ChangeDetails": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Benefit": "NameIdPair",
+        "BriefDescription": "String",
+        "Category": "NameIdPair",
+        "ChangeType": "String",
+        "CreationDate": "DateTimeOffset?",
+        "Emergency": "Boolean?",
+        "Id": "String",
+        "Impact": "NameIdPair",
+        "Location": "ChangeLocation",
+        "Milestone": "NameIdPair",
+        "ModificationDate": "DateTimeOffset?",
+        "Number": "String",
+        "Object": "ConfigurationObject",
+        "OrderedItems": "String",
+        "Priority": "NameIdPair",
+        "ProcessingStatus": "String",
+        "ProcessingStatusPlan": "List<ProcessingStatusPlanEntry>",
+        "ProcessingStatusTransitions": "List<ProcessingStatusTransition>",
+        "ProgressTrail": "String",
+        "Request": "String",
+        "RequestDate": "DateTimeOffset?",
+        "Requester": "NameIdPair",
+        "Requests": "String",
+        "Status": "NameIdPair",
+        "Subcategory": "NameIdPair",
+        "Type": "NameIdPair",
+        "Version": "NameIdPair"
+      }
+    },
+    "ChangeImpact": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Default": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ChangeLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "NameIdPair",
+        "SpecificLocation": "NameIdPair"
+      }
+    },
+    "ChangeOptionalFields": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Boolean1": "Boolean?",
+        "Date1": "DateTimeOffset?",
+        "Memo1": "String",
+        "Number1": "Int64?",
+        "Searchlist1": "NameIdPair",
+        "Text1": "String"
+      }
+    },
+    "ChangePhaseForDetailsEndpoint": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Authorizer": "AssigneeDetailsIncludingNames",
+        "EndDate": "DateTimeOffset?",
+        "PlannedEndDate": "DateTimeOffset?"
+      }
+    },
+    "ChangePhasesForDetailsEndpoint": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Evaluation": "ChangePhaseForDetailsEndpoint",
+        "Prfc": "ChangePhaseForDetailsEndpoint",
+        "Progress": "ChangePhaseForDetailsEndpoint",
+        "Rfc": "ChangePhaseForDetailsEndpoint"
+      }
+    },
+    "ChangePhasesForListEndpoint": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Evaluation": "ChangePhasesForListEndpointEvaluation",
+        "Prfc": "ChangePhasesForListEndpointPrfc",
+        "Progress": "ChangePhasesForListEndpointProgress",
+        "Rfc": "ChangePhasesForListEndpointRfc"
+      }
+    },
+    "ChangePhasesForListEndpointEvaluation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Authorizer": "AssigneeDetailsIncludingNames",
+        "EndDate": "DateTimeOffset?",
+        "NoGoDate": "DateTimeOffset?",
+        "PlannedEndDate": "DateTimeOffset?"
+      }
+    },
+    "ChangePhasesForListEndpointPrfc": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Authorizer": "AssigneeDetailsIncludingNames",
+        "EndDate": "DateTimeOffset?",
+        "RejectedDate": "DateTimeOffset?"
+      }
+    },
+    "ChangePhasesForListEndpointProgress": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Authorizer": "AssigneeDetailsIncludingNames",
+        "EndDate": "DateTimeOffset?",
+        "NoGoDate": "DateTimeOffset?",
+        "PlannedEndDate": "DateTimeOffset?"
+      }
+    },
+    "ChangePhasesForListEndpointRfc": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Authorizer": "AssigneeDetailsIncludingNames",
+        "EndDate": "DateTimeOffset?",
+        "PlannedEndDate": "DateTimeOffset?",
+        "RejectedDate": "DateTimeOffset?"
+      }
+    },
+    "ChangePriority": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Default": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ChangeRequester": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "NameIdPair",
+        "BudgetHolder": "NameIdPair",
+        "Department": "NameIdPair",
+        "Email": "String",
+        "Id": "String",
+        "Location": "NameIdPair",
+        "MobilePhoneNumber": "String",
+        "Name": "String",
+        "PhoneNumber": "String"
+      }
+    },
+    "ChangeSearchlistDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "SearchlistValues": "List<NameIdPair>"
+      }
+    },
+    "ChangeSettings": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ProcessingStatusDeterminedByStatus": "Boolean?"
+      }
+    },
+    "ChangeStatus": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "DefaultFor": "List<String>",
+        "Extensive": "String",
+        "Id": "String",
+        "Name": "String",
+        "Prfc": "String",
+        "Rfc": "String",
+        "Simple": "String"
+      }
+    },
+    "ChangeTemplate": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "ChangeType": "String",
+        "Id": "String",
+        "Number": "String",
+        "WithEvaluation": "Boolean?"
+      }
+    },
+    "ChangeType": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Default": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "CompanyCarDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CompanyCarBudget": "Double?",
+        "HasCompanyCar": "Boolean?"
+      }
+    },
+    "CompensationAndBenefitsDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Expenses": "String",
+        "HotelAllowance": "String",
+        "OtherBenefits": "String",
+        "RepresentationAllowance": "String"
+      }
+    },
+    "ConfigurationObject": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "ObjectId": "String",
+        "ObjectType": "String"
+      }
+    },
+    "ConfigurationObjectDetailed": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "NameIdPair",
+        "Id": "String",
+        "Location": "NameIdPair",
+        "ObjectId": "String",
+        "ObjectType": "String"
+      }
+    },
+    "ContractInformationDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CollectiveLabourAgreement": "ReservationsSearchlistDto",
+        "ContractExpiryDate": "DateTimeOffset?",
+        "ContractHours": "Int32?",
+        "ContractStartDate": "DateTimeOffset?",
+        "ContractType": "ReservationsSearchlistDto",
+        "EducationLevel": "ReservationsSearchlistDto",
+        "EmploymentTerminationDate": "DateTimeOffset?",
+        "EndOfProbationaryPeriod": "DateTimeOffset?",
+        "GrossSalary": "Double?",
+        "HireDate": "DateTimeOffset?",
+        "HolidayDays": "Int32?",
+        "PensionRegistrationNumber": "String",
+        "SalaryScale": "ReservationsSearchlistDto"
+      }
+    },
+    "CopyAssetResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "String",
+        "Name": "String",
+        "Unid": "String"
+      }
+    },
+    "CopyAssetResponseList": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Dataset": "List<CopyAssetResponse>"
+      }
+    },
+    "Costs": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CurrencyPrefix": "String",
+        "CurrencySuffix": "String",
+        "Value": "Double?"
+      }
+    },
+    "CountPersonDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "NumberOfPersons": "Int64?"
+      }
+    },
+    "CreatedAsset": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "CurrencyResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CurrencyPostfix": "String",
+        "CurrencyPrefix": "String"
+      }
+    },
+    "DataSetItem": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Functionalities": "List<SimpleFunctionality>",
+        "Icon": "String",
+        "Id": "String",
+        "Inheritance": "Inheritance",
+        "Properties": "JsonObject",
+        "Text": "String"
+      }
+    },
+    "DeleteAssetsResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Deleted": "List<String>",
+        "Failed": "List<String>",
+        "Missing": "List<String>",
+        "Unauthorized": "List<String>"
+      }
+    },
+    "DeleteGridAssetResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Deleted": "List<String>",
+        "Etag": "String",
+        "Failed": "List<String>",
+        "Missing": "List<String>",
+        "Unauthorized": "List<String>"
+      }
+    },
+    "DropdownOption": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "DropdownOptionId": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "Duration": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BasicPeriods": "Double?",
+        "Id": "String",
+        "InFirstLine": "Boolean?",
+        "InSecondLine": "Boolean?",
+        "Name": "String",
+        "TimeSpanType": "String"
+      }
+    },
+    "EmailInList": {
+      "properties": {
+        "ActionName": "String",
+        "AdditionalProperties": "JsonObject",
+        "Bcc": "List<String>",
+        "Cc": "List<String>",
+        "Content": "String",
+        "CopyToSender": "Boolean?",
+        "DeliveryReceipt": "Boolean?",
+        "Html": "Boolean?",
+        "Id": "String",
+        "IsRemoved": "Boolean?",
+        "Priority": "String",
+        "ReadReceipt": "Boolean?",
+        "ReplyTo": "List<String>",
+        "SendDate": "DateTimeOffset?",
+        "Sender": "String",
+        "Subject": "String",
+        "SuppressAutoReply": "Boolean?",
+        "To": "List<String>"
+      }
+    },
+    "EmergencyContactDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Name": "String",
+        "Relation": "String",
+        "TelephoneNumber": "String"
+      }
+    },
+    "Event": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "Id": "String",
+        "Number": "String"
+      }
+    },
+    "ExplorerMigrated": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Migrated": "Boolean?"
+      }
+    },
+    "ExtendedBranchDto": {
+      "properties": {
+        "AccountManager": "ReservationsSearchlistDto",
+        "AdditionalInfo": "String",
+        "AdditionalProperties": "JsonObject",
+        "Address": "AddressDto",
+        "Attention": "ReservationsSearchlistDto",
+        "AttentionComment": "String",
+        "BranchType": "String",
+        "ClientReferenceNumber": "String",
+        "Contact": "ReservationsSearchlistDto",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "ReservationsSearchlistDto",
+        "Email": "String",
+        "ExtraA": "ReservationsSearchlistDto",
+        "ExtraB": "ReservationsSearchlistDto",
+        "Fax": "String",
+        "HasAttention": "Boolean?",
+        "HeadBranch": "ReservationsSearchlistDto",
+        "Id": "String",
+        "MembershipNumber": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "ReservationsSearchlistDto",
+        "Name": "String",
+        "Notes": "String",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "Phone": "String",
+        "PostalAddress": "AddressDto",
+        "RealEstate": "BranchRealEstateDto",
+        "ServiceWindow": "ReservationsSearchlistDto",
+        "ServiceWindowOption": "String",
+        "Specification": "String",
+        "Status": "String",
+        "SurfaceArea": "Double?",
+        "TimeZone": "String",
+        "VatNumber": "String",
+        "Volume": "Double?",
+        "Website": "String"
+      }
+    },
+    "ExtendedLocationDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Area": "RoomAreaDto",
+        "Branch": "ReservationsSearchlistDto",
+        "BudgetHolder": "ReservationsSearchlistDto",
+        "BuildingZone": "ReservationsSearchlistDto",
+        "Capacity": "Int32?",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "ReservationsSearchlistDto",
+        "Finishing": "RoomFinishingDto",
+        "FunctionalUse": "ReservationsSearchlistDto",
+        "Id": "String",
+        "MajorLocation": "ReservationsSearchlistDto",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "ReservationsSearchlistDto",
+        "Name": "String",
+        "Notes": "String",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "ReservationManagement": "RoomReservationManagementDto",
+        "RoomNumber": "String",
+        "RoomSetup": "String",
+        "RoomStatus": "ReservationsSearchlistDto",
+        "Specification": "String",
+        "Status": "String",
+        "Type": "ReservationsSearchlistDto"
+      }
+    },
+    "ExtendedSupplierDto": {
+      "properties": {
+        "AdditionalInfo": "String",
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Attention": "ReservationsSearchlistDto",
+        "Comments": "String",
+        "CustomerReferenceNumber": "String",
+        "Email": "String",
+        "Fax": "String",
+        "ForChangeManagement": "Boolean?",
+        "ForFirstLine": "Boolean?",
+        "ForOperationalActivity": "Boolean?",
+        "ForSecondLine": "Boolean?",
+        "ForService": "Boolean?",
+        "HasAttention": "Boolean?",
+        "Id": "String",
+        "MainContact": "ReservationsSearchlistDto",
+        "Name": "String",
+        "Notes": "String",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "PostalAddress": "AddressDto",
+        "PostalAddressMemo": "String",
+        "Specification": "String",
+        "Telephone": "String",
+        "VisitorAddress": "AddressDto",
+        "Website": "String"
+      }
+    },
+    "ExternalLink": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Date": "DateTimeOffset?",
+        "Id": "String",
+        "Type": "String"
+      }
+    },
+    "ExternalLinkDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Date": "DateTimeOffset?",
+        "Id": "String",
+        "Type": "String"
+      }
+    },
+    "Field": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DefaultUniqueKey": "Boolean?",
+        "DisplayName": "String",
+        "Key": "String",
+        "Operations": "ForeignKeyOperations",
+        "ReadOnly": "Boolean?",
+        "Required": "Boolean?",
+        "Type": "String"
+      }
+    },
+    "FieldDefinitionResponseItem": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Icon": "String",
+        "Id": "String",
+        "Properties": "Dictionary<String, JsonObject>",
+        "Text": "String"
+      }
+    },
+    "File": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Created": "String",
+        "CreatorId": "String",
+        "Id": "String",
+        "LengthInBytes": "Int64?",
+        "Name": "String",
+        "Operator": "AssetsOperator",
+        "Url": "String"
+      }
+    },
+    "FilterDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Applicable": "String",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ForeignKeyOperations": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "GetCardType": "String",
+        "Link": "String"
+      }
+    },
+    "FrontendAsset": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Data": "JsonObject",
+        "Fields": "JsonObject",
+        "Functionalities": "List<SimpleFunctionality>",
+        "Metadata": "FrontendMetadata",
+        "Settings": "JsonObject"
+      }
+    },
+    "FrontendCapability": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Capability": "CapabilityDto",
+        "Functionalities": "List<SimpleFunctionality>"
+      }
+    },
+    "FrontendFieldDefinition": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DisplayName": "String",
+        "Etag": "String",
+        "FieldName": "String",
+        "FieldType": "String",
+        "Functionalities": "List<SimpleFunctionality>",
+        "Properties": "JsonObject",
+        "ResourceKey": "String",
+        "Sortable": "Boolean?",
+        "ValueType": "String"
+      }
+    },
+    "FrontendMetadata": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "AutoNumbering": "TemplateAutonumbering",
+        "DefaultTemplateName": "String",
+        "Etag": "String",
+        "Functionalities": "List<SimpleFunctionality>",
+        "Icon": "TemplateIcon",
+        "ResourceCategory": "String",
+        "Settings": "TemplateSettings",
+        "Template": "AssetTemplateStructure",
+        "TemplateId": "String",
+        "TemplateName": "String"
+      }
+    },
+    "FullSearchlistDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "GeneralEmail": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Attachments": "String",
+        "Bcc": "String",
+        "Cc": "String",
+        "Content": "String",
+        "CopyToSender": "Boolean?",
+        "DeliveryReceipt": "Boolean?",
+        "HtmlFormat": "Boolean?",
+        "Id": "String",
+        "IsRemoved": "Boolean?",
+        "Priority": "String",
+        "ReadReceipt": "Boolean?",
+        "Recipient": "String",
+        "ReplyTo": "String",
+        "SendDate": "DateTimeOffset?",
+        "Sender": "String",
+        "Subject": "String",
+        "SuppressAutoReply": "Boolean?",
+        "User": "IdAndName"
+      }
+    },
+    "GetSingleVisitorDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Comments": "String",
+        "Created": "DateTimeOffset?",
+        "Creator": "String",
+        "ExternalLinks": "List<ExternalLinkDto>",
+        "Host": "CallerBlockReadDto",
+        "Id": "String",
+        "Links": "GetSingleVisitorDtoLinks",
+        "Modified": "DateTimeOffset?",
+        "Modifier": "String",
+        "Notes": "String",
+        "Number": "String",
+        "OptionalFieldsTab1": "OptionalFieldsReadDto",
+        "OptionalFieldsTab2": "OptionalFieldsReadDto",
+        "Visit": "VisitDto",
+        "Visitor": "GetVisitorDto"
+      }
+    },
+    "GetSingleVisitorDtoLinks": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Host": "HALLink",
+        "Self": "HALLink"
+      }
+    },
+    "GetVisitorDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Badge": "ReservationsSearchlistDto",
+        "CarPark": "ReservationsSearchlistDto",
+        "Email": "String",
+        "IdentificationNumber": "String",
+        "IdentificationType": "ReservationsSearchlistDto",
+        "Name": "String",
+        "NumberPlate": "String",
+        "Organization": "String",
+        "PhoneNumber": "String"
+      }
+    },
+    "Grouping": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Name": "String",
+        "Schema": "GroupingSchema"
+      }
+    },
+    "GroupingSchema": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "HALLink": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Href": "String",
+        "Name": "String"
+      }
+    },
+    "HistoryItem": {
+      "properties": {
+        "Actor": "String",
+        "AdditionalProperties": "JsonObject",
+        "Assignment": "JsonObject",
+        "CallerId": "String",
+        "Date": "DateTimeOffset?",
+        "Field": "JsonObject",
+        "Files": "JsonObject",
+        "Id": "String",
+        "InheritanceParent": "InheritanceParent",
+        "Number": "String",
+        "OperatorId": "String",
+        "Summary": "String",
+        "Type": "String"
+      }
+    },
+    "HistoryItemCollection": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Items": "List<HistoryItem>",
+        "Next": "String"
+      }
+    },
+    "Id": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "IdValue": "String"
+      }
+    },
+    "IdAndName": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IdOnly": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "IdentificationDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BankAccount": "String",
+        "ExpiryDate": "DateTimeOffset?",
+        "IdNumber": "String",
+        "IdType": "ReservationsSearchlistDto",
+        "IssueCountry": "ReservationsSearchlistDto",
+        "IssueDate": "DateTimeOffset?",
+        "IssuePlace": "String",
+        "SocialSecurityNumber": "String"
+      }
+    },
+    "Image": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DownloadUrl": "String",
+        "EntryDate": "DateTimeOffset?",
+        "FileSize": "Double?",
+        "Filename": "String",
+        "InvisibleForCaller": "Boolean?",
+        "OriginalFileName": "String"
+      }
+    },
+    "ImportPermissions": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ExecuteImports": "Boolean?"
+      }
+    },
+    "Incident": {
+      "properties": {
+        "Action": "String",
+        "ActualDuration": "Double?",
+        "AdditionalProperties": "JsonObject",
+        "ArchivingReason": "IncidentArchivingReason",
+        "Asset": "IncidentAsset",
+        "Attachments": "String",
+        "Bookmarked": "Boolean?",
+        "Branch": "IncidentBranch",
+        "BranchExtraFieldA": "Searchlist",
+        "BranchExtraFieldB": "Searchlist",
+        "BriefDescription": "String",
+        "CallDate": "DateTimeOffset?",
+        "CallType": "Searchlist",
+        "Caller": "Caller",
+        "CallerBranch": "IncidentBranch",
+        "CallerLocation": "Searchlist",
+        "Category": "IncidentCategory",
+        "Closed": "Boolean?",
+        "ClosedDate": "DateTimeOffset?",
+        "ClosureCode": "Searchlist",
+        "Completed": "Boolean?",
+        "CompletedDate": "DateTimeOffset?",
+        "Costs": "Double?",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "Searchlist",
+        "Duration": "IncidentDuration",
+        "EntryType": "Searchlist",
+        "EscalationOperator": "Searchlist",
+        "EscalationReason": "Searchlist",
+        "EscalationStatus": "String",
+        "ExpectedTimeSpent": "Double?",
+        "ExternalLinks": "List<IncidentExternalLink>",
+        "ExternalNumber": "String",
+        "FeedbackMessage": "String",
+        "FeedbackRating": "Int64?",
+        "Id": "String",
+        "Impact": "Searchlist",
+        "ItemCosts": "Double?",
+        "Location": "IncidentLocation",
+        "MainIncident": "IncidentMainIncident",
+        "MajorCall": "Boolean?",
+        "MajorCallObject": "IncidentMajorCallObject",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "Searchlist",
+        "Monitored": "Boolean?",
+        "Number": "String",
+        "Object": "Object",
+        "ObjectCosts": "Double?",
+        "OnHold": "Boolean?",
+        "OnHoldDate": "DateTimeOffset?",
+        "OnHoldDuration": "Double?",
+        "Operator": "IncidentOperator",
+        "OperatorGroup": "Searchlist",
+        "OptionalFields1": "IncidentOptionalFields",
+        "OptionalFields2": "IncidentOptionalFields",
+        "PartialIncidents": "List<IncidentPartialIncident>",
+        "Priority": "IncidentPriority",
+        "ProcessingStatus": "IncidentProcessingStatus",
+        "PublishToSsd": "Boolean?",
+        "Request": "String",
+        "Requests": "String",
+        "Responded": "Boolean?",
+        "ResponseDate": "DateTimeOffset?",
+        "Sla": "IncidentSla",
+        "Status": "String",
+        "Subcategory": "IncidentSubcategory",
+        "Supplier": "IncidentSupplier",
+        "TargetDate": "DateTimeOffset?",
+        "TimeSpent": "Double?",
+        "TimeSpentFirstLine": "Double?",
+        "TimeSpentLinkedPartials": "Double?",
+        "TimeSpentPartial": "Double?",
+        "TimeSpentSecondLine": "Double?",
+        "TimeSpentSecondLineAndPartials": "Double?",
+        "Urgency": "Searchlist"
+      }
+    },
+    "IncidentAction": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "EntryDate": "DateTimeOffset?",
+        "Flag": "Double?",
+        "Id": "String",
+        "InvisibleForCaller": "Boolean?",
+        "MemoText": "String",
+        "Operator": "Searchlist",
+        "Person": "Searchlist",
+        "PlainText": "String"
+      }
+    },
+    "IncidentArchivingReason": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentAsset": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "IncidentAttachment": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Description": "String",
+        "DownloadUrl": "String",
+        "EntryDate": "DateTimeOffset?",
+        "FileName": "String",
+        "Id": "String",
+        "InvisibleForCaller": "Boolean?",
+        "Operator": "Searchlist",
+        "Person": "Searchlist",
+        "Size": "Double?"
+      }
+    },
+    "IncidentBranch": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ClientReferenceNumber": "String",
+        "ExtraA": "Searchlist",
+        "ExtraB": "Searchlist",
+        "Id": "String",
+        "Name": "String",
+        "TimeZone": "String"
+      }
+    },
+    "IncidentCategory": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentDuration": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentExternalLink": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Date": "DateTimeOffset?",
+        "Id": "String",
+        "Type": "String"
+      }
+    },
+    "IncidentLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "IncidentBranch",
+        "Id": "String",
+        "Name": "String",
+        "Room": "String"
+      }
+    },
+    "IncidentMainIncident": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Number": "String"
+      }
+    },
+    "IncidentMajorCallObject": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "MajorIncident": "Boolean?",
+        "Name": "String",
+        "Status": "Double?"
+      }
+    },
+    "IncidentOperator": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "Status": "String"
+      }
+    },
+    "IncidentOptionalFields": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Boolean1": "Boolean?",
+        "Boolean2": "Boolean?",
+        "Boolean3": "Boolean?",
+        "Boolean4": "Boolean?",
+        "Boolean5": "Boolean?",
+        "Date1": "DateTimeOffset?",
+        "Date2": "DateTimeOffset?",
+        "Date3": "DateTimeOffset?",
+        "Date4": "DateTimeOffset?",
+        "Date5": "DateTimeOffset?",
+        "Memo1": "String",
+        "Memo2": "String",
+        "Memo3": "String",
+        "Memo4": "String",
+        "Memo5": "String",
+        "Number1": "Double?",
+        "Number2": "Double?",
+        "Number3": "Double?",
+        "Number4": "Double?",
+        "Number5": "Double?",
+        "Searchlist1": "OptionalFieldsSearchlist1",
+        "Searchlist2": "OptionalFieldsSearchlist2",
+        "Searchlist3": "OptionalFieldsSearchlist3",
+        "Searchlist4": "OptionalFieldsSearchlist4",
+        "Searchlist5": "OptionalFieldsSearchlist5",
+        "Text1": "String",
+        "Text2": "String",
+        "Text3": "String",
+        "Text4": "String",
+        "Text5": "String"
+      }
+    },
+    "IncidentPartialIncident": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Link": "String"
+      }
+    },
+    "IncidentPriority": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentProcessingStatus": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentProgresstrailCount": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Count": "Double?"
+      }
+    },
+    "IncidentSla": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "ResponseTargetDate": "DateTimeOffset?",
+        "TargetDate": "DateTimeOffset?"
+      }
+    },
+    "IncidentSubcategory": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentSubcategory2": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Category": "IncidentSubcategoryCategory",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentSubcategoryCategory": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentSupplier": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ForFirstLine": "Boolean?",
+        "ForSecondLine": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "IncidentTimeRegistration": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "Searchlist",
+        "EntryDate": "DateTimeOffset?",
+        "Id": "String",
+        "Modifier": "Searchlist",
+        "Notes": "String",
+        "Operator": "Searchlist",
+        "OperatorGroup": "Searchlist",
+        "Parent": "TimeRegistrationParent",
+        "Reason": "Searchlist",
+        "Status": "JsonObject",
+        "TimeSpent": "Int64?"
+      }
+    },
+    "Inheritance": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Location": "Boolean?",
+        "Person": "Boolean?"
+      }
+    },
+    "InheritanceParent": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "IconId": "String",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "KnowledgeBaseAttachment": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Description": "String",
+        "Filename": "String",
+        "Id": "String",
+        "Size": "Int64?",
+        "UploadDate": "DateTimeOffset?",
+        "UploadedBy": "String"
+      }
+    },
+    "KnowledgeItem": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AvailableTranslations": "List<String>",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "Reference",
+        "ExternalLink": "ExternalLink",
+        "Id": "String",
+        "Manager": "Reference",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "Reference",
+        "News": "Boolean?",
+        "Number": "String",
+        "Parent": "Reference",
+        "StandardSolution": "Reference",
+        "Status": "Reference",
+        "Translation": "KnowledgeItemTranslation",
+        "Urls": "KnowledgeItemUrls",
+        "Visibility": "KnowledgeItemVisibilityRead"
+      }
+    },
+    "KnowledgeItemContent": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CommentsForOperators": "String",
+        "Content": "String",
+        "Description": "String",
+        "Keywords": "String",
+        "Title": "String"
+      }
+    },
+    "KnowledgeItemTranslation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Content": "KnowledgeItemContent",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "Reference",
+        "Language": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "Reference"
+      }
+    },
+    "KnowledgeItemUrls": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Operator": "String",
+        "Public": "String",
+        "Ssp": "String"
+      }
+    },
+    "KnowledgeItemVisibilityRead": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "OperatorVisibilityFilteredOnBranches": "Boolean?",
+        "PublicKnowledgeItem": "Boolean?",
+        "SspVisibility": "String",
+        "SspVisibilityFilteredOnBranches": "Boolean?",
+        "SspVisibleFrom": "DateTimeOffset?",
+        "SspVisibleUntil": "DateTimeOffset?"
+      }
+    },
+    "LanguageDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "LanguageCode": "String",
+        "Name": "String"
+      }
+    },
+    "LinkDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Href": "String",
+        "Type": "String"
+      }
+    },
+    "LinkError": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ErrorCode": "String",
+        "Id": "String"
+      }
+    },
+    "LinkResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AssetId": "String",
+        "LinkId": "String"
+      }
+    },
+    "LinkResults": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "LinkErrors": "List<LinkError>",
+        "Modified": "Boolean?",
+        "UnlinkErrors": "List<UnlinkError>"
+      }
+    },
+    "LinkStatisticsItem": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CountOfLinkedResources": "Int32?",
+        "CountOfLinks": "Int32?",
+        "Target": "BasicTargetData"
+      }
+    },
+    "LinkWithProperties": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "IdAndName",
+        "Id": "String",
+        "Location": "IdAndName",
+        "Name": "String",
+        "Type": "IdAndName"
+      }
+    },
+    "LinkedAsset": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "ArchivedAsset": "Boolean?",
+        "AssetIcon": "TemplateIcon",
+        "AssetId": "String",
+        "CapabilityId": "String",
+        "CapabilityName": "String",
+        "LinkId": "String",
+        "LinkType": "String",
+        "Name": "String",
+        "Status": "String",
+        "Summary": "String",
+        "Type": "String"
+      }
+    },
+    "LinkedLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "LinkedLocationBranch",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "LinkedLocationBranch": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "Links": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Locations": "List<LocationLink>",
+        "Persons": "List<PersonLink>"
+      }
+    },
+    "ListOfOrderedItems": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CurrencyPrefix": "String",
+        "CurrencySuffix": "String",
+        "Results": "List<OrderedItem>"
+      }
+    },
+    "ListOfReservations": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Results": "List<ReservationDto>"
+      }
+    },
+    "ListOfVisitorsDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Links": "ListOfVisitorsDtoLinks",
+        "Results": "List<GetSingleVisitorDto>",
+        "Total": "Int32?"
+      }
+    },
+    "ListOfVisitorsDtoLinks": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "First": "HALLink",
+        "Item": "HALLink",
+        "Last": "HALLink",
+        "Next": "HALLink",
+        "Previous": "HALLink"
+      }
+    },
+    "ListRequester": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "NameIdPair",
+        "BudgetHolder": "NameIdPair",
+        "Department": "NameIdPair",
+        "Id": "String",
+        "Location": "NameIdPair",
+        "Name": "String"
+      }
+    },
+    "Localization": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Language": "String",
+        "UseBrowserLocalization": "Boolean?"
+      }
+    },
+    "LocationDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "BranchDto",
+        "Id": "String",
+        "Name": "String",
+        "Room": "String"
+      }
+    },
+    "LocationLink": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "AssetsBranch",
+        "InheritanceParentId": "String",
+        "LinkId": "String",
+        "LinkedObjectType": "String",
+        "Location": "AssetsLocation"
+      }
+    },
+    "LookAndFeel": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Color": "String",
+        "LogoURL": "String",
+        "SearchBannerURL": "String",
+        "SearchText": "String",
+        "Title": "String",
+        "UseSmallTiles": "Boolean?"
+      }
+    },
+    "LookupEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ManagerAuthorizableChangeActivity": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AuthorizationDate": "DateTimeOffset?",
+        "Authorizer": "TransitionPerformer",
+        "BriefDescription": "String",
+        "Category": "NameIdPair",
+        "Change": "ManagerAuthorizableChangeActivityParent",
+        "CreationDate": "DateTimeOffset?",
+        "Id": "String",
+        "ManagerAction": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Number": "String",
+        "PlannedAuthorizationDate": "DateTimeOffset?",
+        "ProgressTrail": "String",
+        "RejectionReason": "NameIdPair",
+        "Requests": "String",
+        "Status": "NameIdPair",
+        "Subcategory": "NameIdPair"
+      }
+    },
+    "ManagerAuthorizableChangeActivityParent": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Benefit": "NameIdPair",
+        "BriefDescription": "String",
+        "ChangeType": "String",
+        "Emergency": "Boolean?",
+        "Id": "String",
+        "Impact": "NameIdPair",
+        "Location": "ChangeLocation",
+        "Milestone": "NameIdPair",
+        "Number": "String",
+        "Object": "ConfigurationObject",
+        "OrderedItems": "ListOfOrderedItems",
+        "Priority": "NameIdPair",
+        "ProcessingStatus": "String",
+        "ProcessingStatusTransitions": "List<ProcessingStatusTransition>",
+        "ProgressTrail": "String",
+        "Request": "String",
+        "Requester": "NameIdPair",
+        "Requests": "String",
+        "Type": "NameIdPair",
+        "Version": "NameIdPair"
+      }
+    },
+    "ManagerAuthorizableEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AuthorizableType": "String",
+        "BriefDescription": "String",
+        "CreationDate": "DateTimeOffset?",
+        "Id": "String",
+        "LatestParticipation": "ManagerParticipation",
+        "ModificationDate": "DateTimeOffset?",
+        "Number": "String",
+        "Parent": "ManagerAuthorizableParentEntry",
+        "Request": "String",
+        "RequestDate": "DateTimeOffset?",
+        "Requester": "NameIdPair"
+      }
+    },
+    "ManagerAuthorizableParentEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "Id": "String",
+        "Number": "String"
+      }
+    },
+    "ManagerParticipation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Date": "DateTimeOffset?",
+        "Group": "AssigneeGroup",
+        "ParticipationType": "String",
+        "Performer": "TransitionPerformer",
+        "Reason": "NameIdPair",
+        "Type": "String"
+      }
+    },
+    "ManualTriggersResponse": {
+      "properties": {
+        "Actions": "List<AssetsAction>",
+        "AdditionalProperties": "JsonObject"
+      }
+    },
+    "MemoEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "EntryDate": "DateTimeOffset?",
+        "Id": "String",
+        "MemoText": "String",
+        "Operator": "NameIdPair",
+        "Person": "NameIdPair",
+        "PlainText": "String"
+      }
+    },
+    "MemoHistory": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "EntryDate": "DateTimeOffset?",
+        "Flag": "Int64?",
+        "Id": "String",
+        "MemoText": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Operator": "IdAndName"
+      }
+    },
+    "MinimalIncident": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Number": "String"
+      }
+    },
+    "MinimalSimpleChangeData": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Assignee": "AssigneeDetailsIncludingNames",
+        "ClosedDate": "DateTimeOffset?",
+        "ImplementationDate": "DateTimeOffset?",
+        "PlannedImplementationDate": "DateTimeOffset?",
+        "PlannedStartDate": "DateTimeOffset?",
+        "StartDate": "DateTimeOffset?"
+      }
+    },
+    "ModifiedAssetResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Modified": "Boolean?"
+      }
+    },
+    "NameIdDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "NameIdPair": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "NameWrapper": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Name": "String"
+      }
+    },
+    "Object": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "Searchlist",
+        "Id": "String",
+        "Location": "Searchlist",
+        "Make": "Searchlist",
+        "Model": "Searchlist",
+        "Name": "String",
+        "SerialNumber": "String",
+        "Specification": "String",
+        "Type": "Searchlist"
+      }
+    },
+    "ObjectDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AssetId": "String",
+        "Id": "String",
+        "LinkId": "String",
+        "Name": "String"
+      }
+    },
+    "ObjectEnvelope": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Results": "List<ObjectDto>"
+      }
+    },
+    "Occupancy": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "End": "JsonObject",
+        "Interval": "String",
+        "Rate": "Double?",
+        "Start": "JsonObject"
+      }
+    },
+    "OccupiedFacility": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "ReservationsBranch",
+        "Id": "String",
+        "Name": "String",
+        "Occupancy": "List<Occupancy>"
+      }
+    },
+    "OperationalActivity": {
+      "properties": {
+        "Actions": "String",
+        "AdditionalProperties": "JsonObject",
+        "Anomaly": "OperationalActivityWithAllFieldsAnomaly",
+        "Archived": "OperationalActivityWithAllFieldsArchived",
+        "Bookmarked": "Boolean?",
+        "BriefDescription": "String",
+        "Category": "IdAndName",
+        "Costs": "Double?",
+        "CreationDate": "DateTimeOffset?",
+        "EstimatedCosts": "Double?",
+        "EstimatedTime": "Int64?",
+        "Grouping": "IdAndName",
+        "Id": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "NextInSeries": "OperationalActivityNextInSeries",
+        "Number": "String",
+        "Operator": "OperationsManagementOperator",
+        "OperatorGroup": "IdAndName",
+        "OptionalFields1": "IncidentOptionalFields",
+        "OptionalFields2": "IncidentOptionalFields",
+        "PlannedEndDate": "DateTimeOffset?",
+        "PlannedStartDate": "DateTimeOffset?",
+        "Requests": "String",
+        "Resolved": "OperationalActivityWithAllFieldsResolved",
+        "Schema": "IdAndName",
+        "Series": "Series",
+        "Skipped": "OperationalActivityWithAllFieldsSkipped",
+        "Status": "IdAndName",
+        "Subcategory": "IdAndName",
+        "Supplier": "IdAndName",
+        "Type": "IdAndName"
+      }
+    },
+    "OperationalActivityActionResult": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "OperationalActivityEmail": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Results": "List<OperationsManagementEmail>"
+      }
+    },
+    "OperationalActivityNextInSeries": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Number": "String",
+        "PlannedStartDate": "DateTimeOffset?",
+        "Resolved": "OperationalActivityNextInSeriesResolved",
+        "Skipped": "OperationalActivityNextInSeriesSkipped"
+      }
+    },
+    "OperationalActivityNextInSeriesResolved": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DateTime": "DateTimeOffset?",
+        "Value": "Boolean?"
+      }
+    },
+    "OperationalActivityNextInSeriesSkipped": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Reason": "IdAndName",
+        "Value": "Boolean?"
+      }
+    },
+    "OperationalActivityWithAllFields": {
+      "properties": {
+        "Actions": "String",
+        "AdditionalProperties": "JsonObject",
+        "Anomaly": "OperationalActivityWithAllFieldsAnomaly",
+        "Archived": "OperationalActivityWithAllFieldsArchived",
+        "Bookmarked": "Boolean?",
+        "BriefDescription": "String",
+        "Category": "IdAndName",
+        "Costs": "Double?",
+        "CreationDate": "DateTimeOffset?",
+        "EstimatedCosts": "Double?",
+        "EstimatedTime": "Int64?",
+        "Grouping": "IdAndName",
+        "Id": "String",
+        "LinkedAssets": "List<OperationalActivityWithAllFieldsLinkedAsset>",
+        "LinkedBranches": "List<IdAndName>",
+        "LinkedLocations": "List<LinkedLocation>",
+        "ModificationDate": "DateTimeOffset?",
+        "NextInSeries": "OperationalActivityWithAllFieldsNextInSeries",
+        "Number": "String",
+        "Operator": "OperationsManagementOperator",
+        "OperatorGroup": "IdAndName",
+        "OptionalFields1": "IncidentOptionalFields",
+        "OptionalFields2": "IncidentOptionalFields",
+        "PlannedEndDate": "DateTimeOffset?",
+        "PlannedStartDate": "DateTimeOffset?",
+        "Requests": "String",
+        "Resolved": "OperationalActivityWithAllFieldsResolved",
+        "Schema": "IdAndName",
+        "Series": "Series",
+        "Skipped": "OperationalActivityWithAllFieldsSkipped",
+        "Status": "IdAndName",
+        "Subcategory": "IdAndName",
+        "Supplier": "IdAndName",
+        "Type": "IdAndName"
+      }
+    },
+    "OperationalActivityWithAllFieldsAnomaly": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Reason": "IdAndName",
+        "Value": "Boolean?"
+      }
+    },
+    "OperationalActivityWithAllFieldsArchived": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Reason": "IdAndName",
+        "Value": "Boolean?"
+      }
+    },
+    "OperationalActivityWithAllFieldsLinkedAsset": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "OperationalActivityWithAllFieldsNextInSeries": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Number": "String",
+        "PlannedStartDate": "DateTimeOffset?",
+        "Resolved": "OperationalActivityWithAllFieldsNextInSeriesResolved",
+        "Skipped": "OperationalActivityWithAllFieldsNextInSeriesSkipped"
+      }
+    },
+    "OperationalActivityWithAllFieldsNextInSeriesResolved": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DateTime": "DateTimeOffset?",
+        "Value": "Boolean?"
+      }
+    },
+    "OperationalActivityWithAllFieldsNextInSeriesSkipped": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Reason": "IdAndName",
+        "Value": "Boolean?"
+      }
+    },
+    "OperationalActivityWithAllFieldsResolved": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DateTime": "DateTimeOffset?",
+        "Value": "Boolean?"
+      }
+    },
+    "OperationalActivityWithAllFieldsSkipped": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Reason": "IdAndName",
+        "Value": "Boolean?"
+      }
+    },
+    "OperationsManagementAttachment": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Description": "String",
+        "DownloadUrl": "String",
+        "EntryDate": "DateTimeOffset?",
+        "Id": "String",
+        "Name": "String",
+        "Operator": "IdAndName",
+        "Size": "Int64?",
+        "Type": "String"
+      }
+    },
+    "OperationsManagementEmail": {
+      "properties": {
+        "ActionName": "String",
+        "AdditionalProperties": "JsonObject",
+        "Bcc": "List<String>",
+        "Cc": "List<String>",
+        "Content": "String",
+        "CopyToSender": "Boolean?",
+        "DeliveryReceipt": "Boolean?",
+        "Html": "Boolean?",
+        "Id": "String",
+        "IsArchived": "Boolean?",
+        "IsRemoved": "Boolean?",
+        "Operator": "IdAndName",
+        "Priority": "String",
+        "ReadReceipt": "Boolean?",
+        "ReplyTo": "List<String>",
+        "SendDate": "DateTimeOffset?",
+        "Sender": "String",
+        "Subject": "String",
+        "SuppressAutoReply": "Boolean?",
+        "To": "List<String>"
+      }
+    },
+    "OperationsManagementOperator": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "Type": "String"
+      }
+    },
+    "OperationsManagementSettings": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "IsNoteForTimeRegistrationRequired": "Boolean?",
+        "IsOperatorRequired": "Boolean?",
+        "IsReasonForAnomalyRequired": "Boolean?",
+        "IsReasonForSkippingRequired": "Boolean?",
+        "IsReasonForTimeRegistrationRequired": "Boolean?",
+        "IsStatusRequired": "Boolean?",
+        "IsTimeRegistrationEnabled": "Boolean?",
+        "IsTimeRegistrationRequiredWhenResolving": "Boolean?"
+      }
+    },
+    "OperationsManagementTimeRegistration": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "EntryDate": "DateTimeOffset?",
+        "Id": "String",
+        "Note": "String",
+        "Operator": "IdOnly",
+        "OperatorGroup": "IdOnly",
+        "Reason": "IdOnly",
+        "TimeSpent": "Int64?"
+      }
+    },
+    "OperatorChangeDetails": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Asset": "Id",
+        "Benefit": "NameIdPair",
+        "Branch": "NameIdPair",
+        "BriefDescription": "String",
+        "Canceled": "OperatorChangeDetailsCanceled",
+        "Category": "NameIdPair",
+        "ChangeType": "String",
+        "Coordinator": "TransitionPerformer",
+        "Costs": "Costs",
+        "CreationDate": "DateTimeOffset?",
+        "EmergencyChange": "Boolean?",
+        "ExternalNumber": "String",
+        "Id": "String",
+        "Impact": "NameIdPair",
+        "LastModificationDate": "DateTimeOffset?",
+        "Location": "NameIdPair",
+        "Number": "String",
+        "Object": "ConfigurationObjectDetailed",
+        "OptionalFields1": "ChangeOptionalFields",
+        "OptionalFields2": "ChangeOptionalFields",
+        "Phases": "ChangePhasesForDetailsEndpoint",
+        "PossibleActions": "List<String>",
+        "Priority": "NameIdPair",
+        "ProcessingStatus": "String",
+        "ProgressTrail": "String",
+        "RequestDate": "DateTimeOffset?",
+        "Requester": "ChangeRequester",
+        "Requests": "String",
+        "Simple": "SimpleChangeData",
+        "Status": "NameIdPair",
+        "Subcategory": "NameIdPair",
+        "TemplateId": "String",
+        "Type": "NameIdPair"
+      }
+    },
+    "OperatorChangeDetailsCanceled": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CancelDate": "DateTimeOffset?",
+        "CanceledBy": "OperatorChangeDetailsCanceledCanceledBy",
+        "Reason": "NameIdPair"
+      }
+    },
+    "OperatorChangeDetailsCanceledCanceledBy": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "Type": "String"
+      }
+    },
+    "OperatorChangeEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ArchiveReason": "NameIdPair",
+        "Archived": "Boolean?",
+        "Asset": "Id",
+        "Benefit": "NameIdPair",
+        "Branch": "NameIdPair",
+        "BriefDescription": "String",
+        "Canceled": "Canceled",
+        "Category": "NameIdPair",
+        "ChangeType": "String",
+        "Coordinator": "NameIdPair",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "NameIdPair",
+        "CurrentPlanCosts": "Double?",
+        "CurrentPlanTimeSpent": "Int64?",
+        "EstimateCosts": "Double?",
+        "EstimateTimeSpent": "Int64?",
+        "ExternalNumber": "String",
+        "Id": "String",
+        "Impact": "NameIdPair",
+        "Incident": "MinimalIncident",
+        "Location": "NameIdPair",
+        "Milestone": "NameIdPair",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "NameIdPair",
+        "Number": "String",
+        "Object": "ConfigurationObject",
+        "OptionalFields1": "ChangeOptionalFields",
+        "OptionalFields2": "ChangeOptionalFields",
+        "OriginalPlanCosts": "Double?",
+        "OriginalPlanTimeSpent": "Int64?",
+        "Phases": "ChangePhasesForListEndpoint",
+        "Priority": "NameIdPair",
+        "ProcessingStatus": "String",
+        "RealizedCostsOnActivities": "Double?",
+        "RealizedTimeSpentOnActivities": "Int64?",
+        "RemainingCostsOnActivities": "Double?",
+        "RemainingTimeSpentOnActivities": "Int64?",
+        "RequestDate": "DateTimeOffset?",
+        "Requester": "ListRequester",
+        "Simple": "MinimalSimpleChangeData",
+        "SimpleCosts": "Double?",
+        "SimpleTimeSpent": "Int64?",
+        "Status": "NameIdPair",
+        "Subcategory": "NameIdPair",
+        "SubmitDate": "DateTimeOffset?",
+        "Supplier": "NameIdPair",
+        "Template": "NameIdPair",
+        "Type": "NameIdPair",
+        "Urgent": "Boolean?",
+        "Version": "NameIdPair",
+        "WithEvaluation": "Boolean?"
+      }
+    },
+    "OperatorDto": {
+      "properties": {
+        "AccessRoles": "List<LinkDto>",
+        "AccountManager": "Boolean?",
+        "AccountType": "String",
+        "AdditionalProperties": "JsonObject",
+        "ApiAccount": "Boolean?",
+        "Attention": "ReservationsSearchlistDto",
+        "BirthName": "String",
+        "Branch": "BranchDto",
+        "BudgetHolder": "ReservationsSearchlistDto",
+        "ChangeActivitiesOperator": "Boolean?",
+        "ChangeCoordinator": "Boolean?",
+        "Comments": "String",
+        "ContractManager": "Boolean?",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "ReservationsSearchlistDto",
+        "Department": "ReservationsSearchlistDto",
+        "DynamicName": "String",
+        "Email": "String",
+        "EmployeeNumber": "String",
+        "ExchangeAccount": "String",
+        "ExtensiveChangeOperator": "Boolean?",
+        "ExternalHelpDeskParty": "Boolean?",
+        "FaxNumber": "String",
+        "FirstLineCallOperator": "Boolean?",
+        "FirstName": "String",
+        "Gender": "String",
+        "HasApplicationPasswords": "Boolean?",
+        "HasAttention": "Boolean?",
+        "HourlyRate": "Double?",
+        "Id": "String",
+        "Initials": "String",
+        "Installer": "Boolean?",
+        "JobTitle": "String",
+        "KnowledgeBaseManager": "Boolean?",
+        "Language": "ReservationsSearchlistDto",
+        "LinkedPerson": "ReservationsSearchlistDto",
+        "Location": "LocationDto",
+        "LoginName": "String",
+        "LoginPermission": "Boolean?",
+        "MainframeLoginName": "String",
+        "MobileNumber": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "ReservationsSearchlistDto",
+        "NetworkLoginName": "String",
+        "OperationsManager": "Boolean?",
+        "OperationsOperator": "Boolean?",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "PlanningActivityManager": "Boolean?",
+        "Prefixes": "String",
+        "PrincipalId": "String",
+        "ProblemManager": "Boolean?",
+        "ProblemOperator": "Boolean?",
+        "ProjectActiviesOperator": "Boolean?",
+        "ProjectCoordinator": "Boolean?",
+        "RequestForChangeOperator": "Boolean?",
+        "ReservationsOperator": "Boolean?",
+        "ScenarioManager": "Boolean?",
+        "SecondLineCallOperator": "Boolean?",
+        "ServiceOperator": "Boolean?",
+        "SimpleChangeOperator": "Boolean?",
+        "Status": "String",
+        "StockManager": "Boolean?",
+        "SurName": "String",
+        "Telephone": "String",
+        "Title": "String"
+      }
+    },
+    "OperatorGroupDto": {
+      "properties": {
+        "AccessRoles": "List<LinkDto>",
+        "AccountManager": "Boolean?",
+        "AdditionalProperties": "JsonObject",
+        "Attention": "ReservationsSearchlistDto",
+        "Branch": "BranchDto",
+        "BudgetHolder": "ReservationsSearchlistDto",
+        "ChangeActivitiesOperator": "Boolean?",
+        "ChangeCoordinator": "Boolean?",
+        "Comments": "String",
+        "Contact": "OperatorDto",
+        "ContractManager": "Boolean?",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "ReservationsSearchlistDto",
+        "ExtensiveChangeOperator": "Boolean?",
+        "ExternalHelpDeskParty": "Boolean?",
+        "FirstLineCallOperator": "Boolean?",
+        "GroupName": "String",
+        "HasAttention": "Boolean?",
+        "HourlyRate": "Double?",
+        "Id": "String",
+        "Installer": "Boolean?",
+        "KnowledgeBaseManager": "Boolean?",
+        "Location": "LocationDto",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "ReservationsSearchlistDto",
+        "OperationsManager": "Boolean?",
+        "OperationsOperator": "Boolean?",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "PlanningActivityManager": "Boolean?",
+        "PrincipalId": "String",
+        "ProblemManager": "Boolean?",
+        "ProblemOperator": "Boolean?",
+        "ProjectActiviesOperator": "Boolean?",
+        "ProjectCoordinator": "Boolean?",
+        "RequestForChangeOperator": "Boolean?",
+        "ReservationsOperator": "Boolean?",
+        "ScenarioManager": "Boolean?",
+        "SecondLineCallOperator": "Boolean?",
+        "ServiceOperator": "Boolean?",
+        "SimpleChangeOperator": "Boolean?",
+        "Status": "String",
+        "StockManager": "Boolean?"
+      }
+    },
+    "OperatorIdDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "OperatorProgressTrailEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "DownloadUrl": "String",
+        "EntryDate": "DateTimeOffset?",
+        "FileName": "String",
+        "Flag": "Int32?",
+        "Id": "String",
+        "InvisibleForCaller": "Boolean?",
+        "LinkUrl": "String",
+        "MemoText": "String",
+        "Operator": "NameIdPair",
+        "Person": "NameIdPair",
+        "PlainText": "String",
+        "Sender": "String",
+        "Size": "Int64?",
+        "Title": "String",
+        "Type": "String"
+      }
+    },
+    "OperatorSettingsDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Localization": "Localization"
+      }
+    },
+    "OptionalFieldsDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Boolean1": "Boolean?",
+        "Boolean2": "Boolean?",
+        "Boolean3": "Boolean?",
+        "Boolean4": "Boolean?",
+        "Boolean5": "Boolean?",
+        "Date1": "DateTimeOffset?",
+        "Date2": "DateTimeOffset?",
+        "Date3": "DateTimeOffset?",
+        "Date4": "DateTimeOffset?",
+        "Date5": "DateTimeOffset?",
+        "Memo1": "String",
+        "Memo2": "String",
+        "Memo3": "String",
+        "Memo4": "String",
+        "Memo5": "String",
+        "Number1": "Double?",
+        "Number2": "Double?",
+        "Number3": "Double?",
+        "Number4": "Double?",
+        "Number5": "Double?",
+        "Searchlist1": "ReservationsSearchlistDto",
+        "Searchlist2": "ReservationsSearchlistDto",
+        "Searchlist3": "ReservationsSearchlistDto",
+        "Searchlist4": "ReservationsSearchlistDto",
+        "Searchlist5": "ReservationsSearchlistDto",
+        "Text1": "String",
+        "Text2": "String",
+        "Text3": "String",
+        "Text4": "String",
+        "Text5": "String"
+      }
+    },
+    "OptionalFieldsReadDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Boolean1": "Boolean?",
+        "Boolean2": "Boolean?",
+        "Boolean3": "Boolean?",
+        "Boolean4": "Boolean?",
+        "Boolean5": "Boolean?",
+        "Date1": "DateTimeOffset?",
+        "Date2": "DateTimeOffset?",
+        "Date3": "DateTimeOffset?",
+        "Date4": "DateTimeOffset?",
+        "Date5": "DateTimeOffset?",
+        "Memo1": "String",
+        "Memo2": "String",
+        "Memo3": "String",
+        "Memo4": "String",
+        "Memo5": "String",
+        "Number1": "Double?",
+        "Number2": "Double?",
+        "Number3": "Double?",
+        "Number4": "Double?",
+        "Number5": "Double?",
+        "Searchlist1": "ReservationsSearchlistDto",
+        "Searchlist2": "ReservationsSearchlistDto",
+        "Searchlist3": "ReservationsSearchlistDto",
+        "Searchlist4": "ReservationsSearchlistDto",
+        "Searchlist5": "ReservationsSearchlistDto",
+        "Text1": "String",
+        "Text2": "String",
+        "Text3": "String",
+        "Text4": "String",
+        "Text5": "String"
+      }
+    },
+    "OptionalFieldsSearchlist1": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "OptionalFieldsSearchlist2": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "OptionalFieldsSearchlist3": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "OptionalFieldsSearchlist4": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "OptionalFieldsSearchlist5": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "OptionalFieldsTab": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Boolean1": "Boolean?",
+        "Boolean2": "Boolean?",
+        "Boolean3": "Boolean?",
+        "Boolean4": "Boolean?",
+        "Boolean5": "Boolean?",
+        "Date1": "DateTimeOffset?",
+        "Date2": "DateTimeOffset?",
+        "Date3": "DateTimeOffset?",
+        "Date4": "DateTimeOffset?",
+        "Date5": "DateTimeOffset?",
+        "Memo1": "String",
+        "Memo2": "String",
+        "Memo3": "String",
+        "Memo4": "String",
+        "Memo5": "String",
+        "Number1": "Double?",
+        "Number2": "Double?",
+        "Number3": "Double?",
+        "Number4": "Double?",
+        "Number5": "Double?",
+        "Searchlist1": "Searchlist",
+        "Searchlist2": "Searchlist",
+        "Searchlist3": "Searchlist",
+        "Searchlist4": "Searchlist",
+        "Searchlist5": "Searchlist",
+        "Text1": "String",
+        "Text2": "String",
+        "Text3": "String",
+        "Text4": "String",
+        "Text5": "String"
+      }
+    },
+    "OrderedItem": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Amount": "Int32?",
+        "Manufacturer": "NameWrapper",
+        "Model": "NameWrapper",
+        "Name": "String",
+        "Price": "Double?",
+        "Specification": "String",
+        "Type": "NameWrapper"
+      }
+    },
+    "OrderedItemResultDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Amount": "Int32?",
+        "Id": "String",
+        "Name": "String",
+        "Price": "Double?"
+      }
+    },
+    "ParticipantDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "Number": "String"
+      }
+    },
+    "ParticipantsDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Persons": "List<ParticipantDto>",
+        "Visitors": "List<ParticipantDto>"
+      }
+    },
+    "Person": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Avatar": "String",
+        "BranchName": "String",
+        "Function": "String",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "PersonContractV2Dto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CompanyCar": "CompanyCarDto",
+        "CompensationAndBenefits": "CompensationAndBenefitsDto",
+        "ContractInformation": "ContractInformationDto",
+        "PersonId": "String",
+        "TravelAllowance": "TravelAllowanceDto"
+      }
+    },
+    "PersonDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Attention": "ReservationsSearchlistDto",
+        "AttentionComment": "String",
+        "AuthorizeAll": "Boolean?",
+        "AuthorizeBranch": "Boolean?",
+        "AuthorizeBudgetHolder": "Boolean?",
+        "AuthorizeDepartment": "Boolean?",
+        "AuthorizeSubsidiaryBranches": "Boolean?",
+        "BirthName": "String",
+        "Branch": "BranchDto",
+        "BudgetHolder": "ReservationsSearchlistDto",
+        "City": "String",
+        "ClientReferenceNumber": "String",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "ReservationsSearchlistDto",
+        "Department": "ReservationsSearchlistDto",
+        "DepartmentFree": "String",
+        "DynamicName": "String",
+        "Email": "String",
+        "EmployeeNumber": "String",
+        "Fax": "String",
+        "FirstInitials": "String",
+        "FirstName": "String",
+        "Gender": "String",
+        "HasAttention": "Boolean?",
+        "Id": "String",
+        "IsManager": "Boolean?",
+        "JobTitle": "String",
+        "Language": "ReservationsSearchlistDto",
+        "Location": "LocationDto",
+        "MainframeLoginName": "String",
+        "Manager": "ReservationsSearchlistDto",
+        "MobileNumber": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "ReservationsSearchlistDto",
+        "NetworkLoginName": "String",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "PersonExtraFieldA": "ReservationsSearchlistDto",
+        "PersonExtraFieldB": "ReservationsSearchlistDto",
+        "PhoneNumber": "String",
+        "Prefixes": "String",
+        "ShowAllBranches": "Boolean?",
+        "ShowBranch": "Boolean?",
+        "ShowBudgetholder": "Boolean?",
+        "ShowDepartment": "Boolean?",
+        "ShowSubsidiaries": "Boolean?",
+        "Status": "String",
+        "SurName": "String",
+        "TasLoginName": "String",
+        "Title": "String"
+      }
+    },
+    "PersonGroup": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "PersonGroupV2Dto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Branch": "BranchV2Dto",
+        "BudgetHolder": "ReservationsSearchlistDto",
+        "City": "String",
+        "ContactPerson": "ReservationsSearchlistDto",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "ReservationsSearchlistDto",
+        "Department": "ReservationsSearchlistDto",
+        "Email": "String",
+        "Fax": "String",
+        "Id": "String",
+        "Location": "ReservationsSearchlistDto",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "ReservationsSearchlistDto",
+        "Name": "String",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "PhoneNumber": "String"
+      }
+    },
+    "PersonLink": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "InheritanceParentId": "String",
+        "LinkId": "String",
+        "LinkedObjectType": "String",
+        "Person": "Person",
+        "PersonGroup": "PersonGroup"
+      }
+    },
+    "PersonPrivateDetailsV2Dto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Address": "AddressDto",
+        "BirthDetails": "BirthDetailsDto",
+        "EmergencyContact": "EmergencyContactDto",
+        "Identification": "IdentificationDto",
+        "PersonId": "String",
+        "PrivateContactDetails": "PrivateContactDetailsDto"
+      }
+    },
+    "PersonV2Dto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Attention": "AttentionV2Dto",
+        "AuthorizeAll": "Boolean?",
+        "AuthorizeBranch": "Boolean?",
+        "AuthorizeBudgetHolder": "Boolean?",
+        "AuthorizeDepartment": "Boolean?",
+        "AuthorizeSubsidiaryBranches": "Boolean?",
+        "BirthName": "String",
+        "Branch": "BranchV2Dto",
+        "BudgetHolder": "ReservationsSearchlistDto",
+        "City": "String",
+        "CreationDate": "DateTimeOffset?",
+        "Creator": "ReservationsSearchlistDto",
+        "Department": "ReservationsSearchlistDto",
+        "DynamicName": "String",
+        "Email": "String",
+        "EmployeeNumber": "String",
+        "Fax": "String",
+        "FirstInitials": "String",
+        "FirstName": "String",
+        "HasAttention": "Boolean?",
+        "HasSspAccess": "Boolean?",
+        "Id": "String",
+        "IsCaller": "Boolean?",
+        "IsManager": "Boolean?",
+        "JobTitle": "String",
+        "Language": "PersonV2DtoLanguage",
+        "Location": "ReservationsSearchlistDto",
+        "MainframeLoginName": "String",
+        "Manager": "ReservationsSearchlistDto",
+        "MobileNumber": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Modifier": "ReservationsSearchlistDto",
+        "NetworkLoginName": "String",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "PersonExtraFieldA": "ReservationsSearchlistDto",
+        "PersonExtraFieldB": "ReservationsSearchlistDto",
+        "PhoneNumber": "String",
+        "Prefixes": "String",
+        "PrincipalId": "String",
+        "ShowAllBranches": "Boolean?",
+        "ShowBranch": "Boolean?",
+        "ShowBudgetholder": "Boolean?",
+        "ShowDepartment": "Boolean?",
+        "ShowObjectsOfBranch": "Boolean?",
+        "ShowObjectsOfSubsidiaries": "Boolean?",
+        "ShowSubsidiaries": "Boolean?",
+        "SurName": "String",
+        "TasLoginName": "String",
+        "Title": "String"
+      }
+    },
+    "PersonV2DtoLanguage": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Code": "String",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "PossibleStatusValues": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Closing": "List<NameIdPair>",
+        "Implementing": "List<NameIdPair>",
+        "NotStarting": "List<NameIdPair>",
+        "Starting": "List<NameIdPair>"
+      }
+    },
+    "Priority": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "FirstLineDuration": "PriorityFirstLineDuration",
+        "Id": "String",
+        "Name": "String",
+        "SecondLineDuration": "PrioritySecondLineDuration"
+      }
+    },
+    "PriorityFirstLineDuration": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "PrioritySecondLineDuration": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "PrivateContactDetailsDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Email": "String",
+        "Fax": "String",
+        "MobileNumber": "String",
+        "PhoneNumber1": "String",
+        "PhoneNumber2": "String"
+      }
+    },
+    "ProcessingStatus": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Default": "Boolean?",
+        "Id": "String",
+        "Name": "String",
+        "OnHold": "String",
+        "ProcessingState": "String",
+        "Response": "String"
+      }
+    },
+    "ProcessingStatusPlanEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AssigneeGroup": "AssigneeGroup",
+        "Performer": "TransitionPerformer",
+        "PlannedEndDate": "DateTimeOffset?",
+        "ProcessingStatus": "String"
+      }
+    },
+    "ProcessingStatusTransition": {
+      "properties": {
+        "Action": "String",
+        "AdditionalProperties": "JsonObject",
+        "Date": "DateTimeOffset?",
+        "From": "String",
+        "Performer": "TransitionPerformer",
+        "Reason": "NameIdPair",
+        "To": "String"
+      }
+    },
+    "ProductVersion": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Major": "Double?",
+        "Minor": "Double?",
+        "Patch": "Double?"
+      }
+    },
+    "ProgressTrail": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "DownloadUrl": "String",
+        "EntryDate": "DateTimeOffset?",
+        "FileName": "String",
+        "Flag": "Double?",
+        "Id": "String",
+        "InvisibleForCaller": "Boolean?",
+        "MemoText": "String",
+        "Operator": "Searchlist",
+        "Person": "Searchlist",
+        "PlainText": "String",
+        "Sender": "String",
+        "Size": "Double?",
+        "Title": "String",
+        "User": "Searchlist"
+      }
+    },
+    "PublicProgressTrailEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "DownloadUrl": "String",
+        "EntryDate": "DateTimeOffset?",
+        "FileName": "String",
+        "Flag": "Int32?",
+        "Id": "String",
+        "LinkUrl": "String",
+        "MemoText": "String",
+        "Operator": "NameIdPair",
+        "Person": "NameIdPair",
+        "PlainText": "String",
+        "Size": "Int64?",
+        "Type": "String"
+      }
+    },
+    "Reference": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ReportingRoleDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "AssignedPermissions": "List<String>",
+        "Id": "String",
+        "Name": "String",
+        "Principals": "List<String>",
+        "Target": "String"
+      }
+    },
+    "Request": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "EntryDate": "DateTimeOffset?",
+        "Flag": "Double?",
+        "Id": "String",
+        "MemoText": "String",
+        "Operator": "Searchlist",
+        "Person": "Searchlist",
+        "PlainText": "String"
+      }
+    },
+    "RequestEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "EntryDate": "DateTimeOffset?",
+        "Flag": "Int32?",
+        "Id": "String",
+        "MemoText": "String",
+        "Operator": "NameIdPair",
+        "Person": "NameIdPair",
+        "PlainText": "String"
+      }
+    },
+    "RequestedChangeEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "ChangeType": "String",
+        "CreationDate": "DateTimeOffset?",
+        "Id": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Number": "String",
+        "ProcessingStatus": "String",
+        "ProcessingStatusTransitions": "List<ProcessingStatusTransition>",
+        "Request": "String",
+        "RequestDate": "DateTimeOffset?",
+        "Requester": "NameIdPair"
+      }
+    },
+    "Requester": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "ReservationsBranch",
+        "Email": "String",
+        "Id": "String",
+        "Name": "String",
+        "Telephone": "String"
+      }
+    },
+    "RequesterBranch": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterBranchDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterBranchV2Dto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "PhoneNumber": "String"
+      }
+    },
+    "RequesterCaller": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DynamicName": "String",
+        "Id": "String"
+      }
+    },
+    "RequesterCategory": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Modules": "RequesterCategoryModules",
+        "Name": "String",
+        "Parent": "RequesterCategoryParent",
+        "Translations": "List<RequesterCategoryTranslation>"
+      }
+    },
+    "RequesterCategoryModules": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Changes": "Boolean?",
+        "Incidents": "Boolean?",
+        "Operations": "Boolean?",
+        "Problems": "Boolean?",
+        "Projects": "Boolean?",
+        "Services": "Boolean?"
+      }
+    },
+    "RequesterCategoryParent": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterCategoryTranslation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Locale": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterImage": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DownloadUrl": "String",
+        "EntryDate": "DateTimeOffset?",
+        "FileSize": "Double?",
+        "Filename": "String",
+        "OriginalFileName": "String"
+      }
+    },
+    "RequesterIncident": {
+      "properties": {
+        "Action": "String",
+        "AdditionalProperties": "JsonObject",
+        "Asset": "RequesterIncidentAsset",
+        "Attachments": "String",
+        "Branch": "RequesterBranch",
+        "BriefDescription": "String",
+        "CallDate": "DateTimeOffset?",
+        "CallType": "Searchlist",
+        "Caller": "RequesterCaller",
+        "CallerBranch": "RequesterBranch",
+        "CallerLocation": "Searchlist",
+        "Category": "RequesterIncidentCategory",
+        "Closed": "Boolean?",
+        "ClosedDate": "DateTimeOffset?",
+        "ClosureCode": "Searchlist",
+        "Completed": "Boolean?",
+        "CompletedDate": "DateTimeOffset?",
+        "Costs": "Double?",
+        "Duration": "RequesterIncidentDuration",
+        "ExpectedTimeSpent": "Double?",
+        "FeedbackMessage": "String",
+        "FeedbackRating": "Int64?",
+        "Id": "String",
+        "Impact": "Searchlist",
+        "Location": "RequesterIncidentLocation",
+        "Number": "String",
+        "Object": "RequesterObject",
+        "OnHold": "Boolean?",
+        "Operator": "IncidentOperator",
+        "OperatorGroup": "Searchlist",
+        "Priority": "RequesterIncidentPriority",
+        "ProcessingStatus": "RequesterIncidentProcessingStatus",
+        "Request": "String",
+        "Requests": "String",
+        "Status": "String",
+        "Subcategory": "RequesterIncidentSubcategory",
+        "TargetDate": "DateTimeOffset?",
+        "TimeSpent": "Double?",
+        "Urgency": "Searchlist"
+      }
+    },
+    "RequesterIncidentAsset": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "RequesterIncidentCategory": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterIncidentDuration": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterIncidentLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "RequesterBranch",
+        "Id": "String",
+        "Name": "String",
+        "Room": "String"
+      }
+    },
+    "RequesterIncidentPriority": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterIncidentProcessingStatus": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterIncidentProgresstrailCount": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Count": "Double?"
+      }
+    },
+    "RequesterIncidentSubcategory": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "RequesterLocationDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "ReservationsSearchlistDto",
+        "BuildingZone": "ReservationsSearchlistDto",
+        "Id": "String",
+        "Name": "String",
+        "RoomNumber": "String"
+      }
+    },
+    "RequesterObject": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "Searchlist",
+        "Id": "String",
+        "Location": "Searchlist",
+        "Name": "String",
+        "Type": "Searchlist"
+      }
+    },
+    "RequesterPersonV2Dto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "RequesterBranchV2Dto",
+        "City": "String",
+        "Department": "ReservationsSearchlistDto",
+        "DynamicName": "String",
+        "Email": "String",
+        "Fax": "String",
+        "FirstName": "String",
+        "Id": "String",
+        "JobTitle": "String",
+        "Location": "ReservationsSearchlistDto",
+        "MobileNumber": "String",
+        "PhoneNumber": "String",
+        "SurName": "String"
+      }
+    },
+    "ReservableAssetAssignments": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branches": "List<ReservableAssetBranchDto>",
+        "Location": "ReservableAssetLocationDto",
+        "PersonGroups": "List<NameIdDto>",
+        "Persons": "List<NameIdDto>"
+      }
+    },
+    "ReservableAssetBranchDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "TimeZone": "String"
+      }
+    },
+    "ReservableAssetDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AssetId": "String",
+        "AssetName": "String",
+        "Assignments": "ReservableAssetAssignments",
+        "ReservableIntervals": "List<ReservableIntervalDto>"
+      }
+    },
+    "ReservableAssetIntervalDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AssetId": "String",
+        "End": "DateTimeOffset?",
+        "Name": "String",
+        "ObjectId": "String",
+        "Start": "DateTimeOffset?"
+      }
+    },
+    "ReservableAssetLocationDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "ReservableAssetBranchDto",
+        "Location": "NameIdDto"
+      }
+    },
+    "ReservableForAsset": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AssetId": "String",
+        "Name": "String",
+        "ObjectId": "String",
+        "StandardService": "Boolean?"
+      }
+    },
+    "ReservableForLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "StandardService": "Boolean?"
+      }
+    },
+    "ReservableIntervalDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "From": "DateTimeOffset?",
+        "To": "DateTimeOffset?"
+      }
+    },
+    "ReservableLocationIntervalDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "End": "DateTimeOffset?",
+        "LocationId": "String",
+        "Start": "DateTimeOffset?"
+      }
+    },
+    "ReservableServiceDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "Description": "String",
+        "ExternalLinks": "List<ExternalLinkDto>",
+        "Id": "String",
+        "Name": "String",
+        "OptionalFields1": "OptionalFieldsTab",
+        "OptionalFields2": "OptionalFieldsTab",
+        "ReservableFor": "String",
+        "ReservableForAssets": "List<ReservableForAsset>",
+        "ReservableForLocations": "List<ReservableForLocation>",
+        "ReservableInSsp": "Boolean?",
+        "SeparatelyReservable": "Boolean?",
+        "ServiceType": "Searchlist",
+        "ServiceWindowId": "String",
+        "TermsOfSupply": "String"
+      }
+    },
+    "ReservationDocumentDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Description": "String",
+        "DownloadUrl": "String",
+        "EntryDate": "DateTimeOffset?",
+        "FileName": "String",
+        "Id": "String",
+        "Operator": "UploaderDto",
+        "Person": "UploaderDto",
+        "Size": "Int64?"
+      }
+    },
+    "ReservationDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "BriefDescription": "String",
+        "Event": "Event",
+        "ExternalLinks": "List<ExternalLinkDto>",
+        "Id": "String",
+        "ModificationDate": "DateTimeOffset?",
+        "Notes": "String",
+        "Number": "String",
+        "NumberOfPersons": "Int32?",
+        "Operator": "ReservationsOperator",
+        "OperatorGroup": "ReservationsOperator",
+        "OptionalFields1": "OptionalFieldsTab",
+        "OptionalFields2": "OptionalFieldsTab",
+        "Participants": "ParticipantsDto",
+        "PlannedEndDate": "DateTimeOffset?",
+        "PlannedStartDate": "DateTimeOffset?",
+        "ProcessingStatus": "Searchlist",
+        "Requester": "Requester",
+        "ReservedFacilities": "List<ReservedFacility>",
+        "ReservedForOther": "Requester",
+        "Series": "SeriesDto",
+        "Status": "String"
+      }
+    },
+    "ReservationsBranch": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ReservationsLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "ReservationsBranch",
+        "Capacity": "Int32?",
+        "Id": "String",
+        "Name": "String",
+        "RoomNumber": "String"
+      }
+    },
+    "ReservationsOperator": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ReservationsSearchlistDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ReservationsSearchlistWithExternalLinkDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ExternalLinks": "List<ExternalLinkDto>",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ReservedAsset": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "ReservedFacility": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Asset": "ReservedAsset",
+        "EndDateBlock": "DateTimeOffset?",
+        "Id": "String",
+        "IssueDate": "DateTimeOffset?",
+        "Location": "ReservedLocation",
+        "Object": "ReservedObject",
+        "PlannedEndDate": "DateTimeOffset?",
+        "PlannedStartDate": "DateTimeOffset?",
+        "ReservedServices": "List<ReservedService>",
+        "ReturnDate": "DateTimeOffset?",
+        "StartDateBlock": "DateTimeOffset?"
+      }
+    },
+    "ReservedLocation": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Branch": "ReservationsBranch",
+        "Id": "String",
+        "Name": "String",
+        "RoomNumber": "String",
+        "RoomType": "Searchlist"
+      }
+    },
+    "ReservedObject": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Make": "Searchlist",
+        "Model": "Searchlist",
+        "Name": "String",
+        "Type": "Searchlist"
+      }
+    },
+    "ReservedService": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Amount": "Int32?",
+        "Closed": "Boolean?",
+        "ClosedDate": "DateTimeOffset?",
+        "DeliveryLocationId": "String",
+        "DeliveryTime": "DateTimeOffset?",
+        "Id": "String",
+        "Notes": "String",
+        "OperatorId": "String",
+        "ServiceId": "String",
+        "SupplierId": "String",
+        "TotalCosts": "Double?"
+      }
+    },
+    "RoleConfigurationListItemDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Links": "RoleConfigurationListItemDtoLinks",
+        "Ready": "Boolean?"
+      }
+    },
+    "RoleConfigurationListItemDtoLinks": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "From": "LinkDto",
+        "Of": "LinkDto",
+        "Self": "LinkDto"
+      }
+    },
+    "RoleConfigurationListResultDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Embedded": "RoleConfigurationListResultDtoEmbedded",
+        "Links": "RoleConfigurationListResultDtoLinks"
+      }
+    },
+    "RoleConfigurationListResultDtoEmbedded": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Item": "List<RoleConfigurationListItemDto>"
+      }
+    },
+    "RoleConfigurationListResultDtoLinks": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Self": "LinkDto"
+      }
+    },
+    "RoleConfigurationResultDtoV2": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AssignedPermissions": "List<AssignedPermissionDtoV2>",
+        "CreatedAt": "DateTimeOffset?",
+        "Id": "String",
+        "Licensed": "Boolean?",
+        "Links": "RoleConfigurationResultDtoV2Links",
+        "Ready": "Boolean?"
+      }
+    },
+    "RoleConfigurationResultDtoV2Links": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "From": "LinkDto",
+        "Of": "LinkDto",
+        "Self": "LinkDto"
+      }
+    },
+    "RoleLinks": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archive": "TypelessLinkDto",
+        "Self": "LinkDto",
+        "Unarchive": "TypelessLinkDto"
+      }
+    },
+    "RoleListEmbedded": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Item": "List<RoleListItemDto>"
+      }
+    },
+    "RoleListItemDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Licensed": "Boolean?",
+        "Links": "RoleLinks",
+        "Name": "String"
+      }
+    },
+    "RoleListLinks": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Self": "LinkDto"
+      }
+    },
+    "RoleListResultDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Embedded": "RoleListEmbedded",
+        "Links": "RoleListLinks"
+      }
+    },
+    "RoleResultDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "CreatorId": "String",
+        "Id": "String",
+        "Licensed": "Boolean?",
+        "Links": "RoleResultLinks",
+        "ModificationDate": "DateTimeOffset?",
+        "ModifierId": "String",
+        "Name": "String",
+        "Target": "String"
+      }
+    },
+    "RoleResultLinks": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archive": "TypelessLinkDto",
+        "Self": "LinkDto",
+        "Unarchive": "TypelessLinkDto"
+      }
+    },
+    "RoomAreaDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CommunalArea": "Double?",
+        "FunctionalArea": "Double?",
+        "GrossFloorArea": "Double?",
+        "GrossVolume": "Double?",
+        "Height": "Double?",
+        "HorizontalCirculationArea": "Double?",
+        "Length": "Double?",
+        "LettableArea": "Double?",
+        "NetFloorArea": "Double?",
+        "NetVolume": "Double?",
+        "TareFloorArea": "Double?",
+        "VerticalCirculationArea": "Double?",
+        "Width": "Double?"
+      }
+    },
+    "RoomFinishingDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CeilingArea": "Double?",
+        "CeilingCovering": "ReservationsSearchlistDto",
+        "FloorArea": "Double?",
+        "FloorCovering": "ReservationsSearchlistDto",
+        "GlassArea": "Double?",
+        "GlassMaterial": "ReservationsSearchlistDto",
+        "WallArea": "Double?",
+        "WallCovering": "ReservationsSearchlistDto"
+      }
+    },
+    "RoomReservationManagementDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BlockTime": "Int32?",
+        "Deposit": "Double?",
+        "ExtraInformation": "String",
+        "HighRate": "Double?",
+        "Issuable": "Boolean?",
+        "LeaseText": "String",
+        "Price": "Double?",
+        "PricePer": "String",
+        "RequiresApproval": "Boolean?",
+        "Reservable": "Boolean?",
+        "ReservableBy": "String",
+        "ReservableByPersonGroup": "ReservationsSearchlistDto",
+        "ReservableInSsd": "Boolean?",
+        "ServiceWindow": "ReservationsSearchlistDto",
+        "ServiceWindowAppliesTo": "String",
+        "VisibleInSsd": "Boolean?"
+      }
+    },
+    "Schemas": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "Search": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Type": "String"
+      }
+    },
+    "Searchlist": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "Series": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BriefDescription": "String",
+        "Id": "String",
+        "Number": "String"
+      }
+    },
+    "SeriesDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "ServiceDetailsDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "AvailableForIncidents": "Boolean?",
+        "AvailableForReservations": "Boolean?",
+        "DefaultFirstLineOperator": "String",
+        "DefaultReservationsOperator": "String",
+        "DefaultSecondLineOperator": "String",
+        "Id": "String",
+        "Manager": "String",
+        "Name": "String",
+        "ServiceType": "ReservationsSearchlistDto",
+        "Type": "String"
+      }
+    },
+    "ServiceListEntryDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "AvailableForIncidents": "Boolean?",
+        "AvailableForReservations": "Boolean?",
+        "BriefDescription": "String",
+        "Id": "String",
+        "Name": "String",
+        "Published": "Boolean?"
+      }
+    },
+    "SimpleAvatarDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Avatar": "String"
+      }
+    },
+    "SimpleChangeData": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Assignee": "AssigneeDetailsIncludingNames",
+        "ClosedDate": "DateTimeOffset?",
+        "ImplementationDate": "DateTimeOffset?",
+        "PlannedImplementationDate": "DateTimeOffset?",
+        "PlannedStartDate": "DateTimeOffset?",
+        "PossibleStatusValues": "PossibleStatusValues",
+        "StartDate": "DateTimeOffset?"
+      }
+    },
+    "SimpleFunctionality": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Name": "String",
+        "Parameters": "JsonObject"
+      }
+    },
+    "SlaService": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ContractId": "String",
+        "ContractName": "String",
+        "ContractSequenceNumber": "String",
+        "Id": "String",
+        "ServiceId": "String",
+        "ServiceLevelId": "String",
+        "ServiceLevelName": "String",
+        "ServiceName": "String"
+      }
+    },
+    "SmallSupplierContactDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DynamicName": "String",
+        "FirstName": "String",
+        "Id": "String",
+        "LastName": "String",
+        "Prefixes": "String",
+        "Supplier": "SmallSupplierDto"
+      }
+    },
+    "SmallSupplierDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "StockQuantitiesItem": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "BulkItem": "BasicBulkItem",
+        "Etag": "String",
+        "Id": "String",
+        "Quantity": "Int32?",
+        "Stock": "BasicStockWithAssignmentInfo"
+      }
+    },
+    "SupplierContactDto": {
+      "properties": {
+        "AdditionalInfo": "String",
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "DynamicName": "String",
+        "Email": "String",
+        "FaxNumber": "String",
+        "FirstName": "String",
+        "Gender": "String",
+        "Id": "String",
+        "Initials": "String",
+        "JobTitle": "String",
+        "LastName": "String",
+        "MobileNumber": "String",
+        "Notes": "String",
+        "OptionalFields1": "OptionalFieldsDto",
+        "OptionalFields2": "OptionalFieldsDto",
+        "Prefixes": "String",
+        "Supplier": "SmallSupplierDto",
+        "Telephone": "String",
+        "Title": "String"
+      }
+    },
+    "SupplierDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ForChangeManagement": "Boolean?",
+        "ForFirstLine": "Boolean?",
+        "ForOperationalActivity": "Boolean?",
+        "ForSecondLine": "Boolean?",
+        "ForService": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "TOPdeskJsonContext": {
+      "properties": {
+        "ActivityStatusModel": "JsonTypeInfo<ActivityStatus>",
+        "ActivityTemplateModel": "JsonTypeInfo<ActivityTemplate>",
+        "AddressDtoModel": "JsonTypeInfo<AddressDto>",
+        "ArchivePersonGroupResponseArchivingReasonModel": "JsonTypeInfo<ArchivePersonGroupResponseArchivingReason>",
+        "ArchivePersonGroupResponseModel": "JsonTypeInfo<ArchivePersonGroupResponse>",
+        "AssetDataModel": "JsonTypeInfo<AssetData>",
+        "AssetStatusModel": "JsonTypeInfo<AssetStatus>",
+        "AssetTemplateStructureModel": "JsonTypeInfo<AssetTemplateStructure>",
+        "AssetsActionModel": "JsonTypeInfo<AssetsAction>",
+        "AssetsBranchModel": "JsonTypeInfo<AssetsBranch>",
+        "AssetsLocationModel": "JsonTypeInfo<AssetsLocation>",
+        "AssetsOperatorModel": "JsonTypeInfo<AssetsOperator>",
+        "AssignedPermissionDtoV2Model": "JsonTypeInfo<AssignedPermissionDtoV2>",
+        "AssigneeDetailsIncludingNamesModel": "JsonTypeInfo<AssigneeDetailsIncludingNames>",
+        "AssigneeGroupModel": "JsonTypeInfo<AssigneeGroup>",
+        "AssignmentLinkResponseModel": "JsonTypeInfo<AssignmentLinkResponse>",
+        "AttentionV2DtoModel": "JsonTypeInfo<AttentionV2Dto>",
+        "AuthorizableChangeDetailsModel": "JsonTypeInfo<AuthorizableChangeDetails>",
+        "AvatarDtoModel": "JsonTypeInfo<AvatarDto>",
+        "BasicBranchModel": "JsonTypeInfo<BasicBranch>",
+        "BasicBulkItemModel": "JsonTypeInfo<BasicBulkItem>",
+        "BasicBulkItemTemplateModel": "JsonTypeInfo<BasicBulkItemTemplate>",
+        "BasicLocationModel": "JsonTypeInfo<BasicLocation>",
+        "BasicStockWithAssignmentInfoModel": "JsonTypeInfo<BasicStockWithAssignmentInfo>",
+        "BasicTargetDataModel": "JsonTypeInfo<BasicTargetData>",
+        "BirthDetailsDtoModel": "JsonTypeInfo<BirthDetailsDto>",
+        "Boolean": "JsonTypeInfo<Boolean>",
+        "BranchAttachmentDtoModel": "JsonTypeInfo<BranchAttachmentDto>",
+        "BranchDtoModel": "JsonTypeInfo<BranchDto>",
+        "BranchRealEstateDtoModel": "JsonTypeInfo<BranchRealEstateDto>",
+        "BranchV2DtoModel": "JsonTypeInfo<BranchV2Dto>",
+        "BulkLinkResponseModel": "JsonTypeInfo<BulkLinkResponse>",
+        "CalendarDetailsModel": "JsonTypeInfo<CalendarDetails>",
+        "CallerBlockReadDtoModel": "JsonTypeInfo<CallerBlockReadDto>",
+        "CallerModel": "JsonTypeInfo<Caller>",
+        "CanceledModel": "JsonTypeInfo<Canceled>",
+        "CapabilityDtoModel": "JsonTypeInfo<CapabilityDto>",
+        "CardTypeModel": "JsonTypeInfo<CardType>",
+        "CardTypeOperationsModel": "JsonTypeInfo<CardTypeOperations>",
+        "CardTypesModel": "JsonTypeInfo<CardTypes>",
+        "CategoryModel": "JsonTypeInfo<Category>",
+        "CategoryModulesModel": "JsonTypeInfo<CategoryModules>",
+        "CategoryParentModel": "JsonTypeInfo<CategoryParent>",
+        "CategoryTranslationModel": "JsonTypeInfo<CategoryTranslation>",
+        "ChangeActivityDetailsModel": "JsonTypeInfo<ChangeActivityDetails>",
+        "ChangeActivityEntryModel": "JsonTypeInfo<ChangeActivityEntry>",
+        "ChangeActivityParentModel": "JsonTypeInfo<ChangeActivityParent>",
+        "ChangeBenefitModel": "JsonTypeInfo<ChangeBenefit>",
+        "ChangeCalendarEntryModel": "JsonTypeInfo<ChangeCalendarEntry>",
+        "ChangeDetailsModel": "JsonTypeInfo<ChangeDetails>",
+        "ChangeImpactModel": "JsonTypeInfo<ChangeImpact>",
+        "ChangeLocationModel": "JsonTypeInfo<ChangeLocation>",
+        "ChangeOptionalFieldsModel": "JsonTypeInfo<ChangeOptionalFields>",
+        "ChangePhaseForDetailsEndpointModel": "JsonTypeInfo<ChangePhaseForDetailsEndpoint>",
+        "ChangePhasesForDetailsEndpointModel": "JsonTypeInfo<ChangePhasesForDetailsEndpoint>",
+        "ChangePhasesForListEndpointEvaluationModel": "JsonTypeInfo<ChangePhasesForListEndpointEvaluation>",
+        "ChangePhasesForListEndpointModel": "JsonTypeInfo<ChangePhasesForListEndpoint>",
+        "ChangePhasesForListEndpointPrfcModel": "JsonTypeInfo<ChangePhasesForListEndpointPrfc>",
+        "ChangePhasesForListEndpointProgressModel": "JsonTypeInfo<ChangePhasesForListEndpointProgress>",
+        "ChangePhasesForListEndpointRfcModel": "JsonTypeInfo<ChangePhasesForListEndpointRfc>",
+        "ChangePriorityModel": "JsonTypeInfo<ChangePriority>",
+        "ChangeRequesterModel": "JsonTypeInfo<ChangeRequester>",
+        "ChangeSearchlistDtoModel": "JsonTypeInfo<ChangeSearchlistDto>",
+        "ChangeSettingsModel": "JsonTypeInfo<ChangeSettings>",
+        "ChangeStatusModel": "JsonTypeInfo<ChangeStatus>",
+        "ChangeTemplateModel": "JsonTypeInfo<ChangeTemplate>",
+        "ChangeTypeModel": "JsonTypeInfo<ChangeType>",
+        "CompanyCarDtoModel": "JsonTypeInfo<CompanyCarDto>",
+        "CompensationAndBenefitsDtoModel": "JsonTypeInfo<CompensationAndBenefitsDto>",
+        "ConfigurationObjectDetailedModel": "JsonTypeInfo<ConfigurationObjectDetailed>",
+        "ConfigurationObjectModel": "JsonTypeInfo<ConfigurationObject>",
+        "ContractInformationDtoModel": "JsonTypeInfo<ContractInformationDto>",
+        "CopyAssetResponseListModel": "JsonTypeInfo<CopyAssetResponseList>",
+        "CopyAssetResponseModel": "JsonTypeInfo<CopyAssetResponse>",
+        "CostsModel": "JsonTypeInfo<Costs>",
+        "CountPersonDtoModel": "JsonTypeInfo<CountPersonDto>",
+        "CreatedAssetModel": "JsonTypeInfo<CreatedAsset>",
+        "CurrencyResponseModel": "JsonTypeInfo<CurrencyResponse>",
+        "DataSetItemModel": "JsonTypeInfo<DataSetItem>",
+        "DateTimeOffset": "JsonTypeInfo<DateTimeOffset>",
+        "DeleteAssetsResponseModel": "JsonTypeInfo<DeleteAssetsResponse>",
+        "DeleteGridAssetResponseModel": "JsonTypeInfo<DeleteGridAssetResponse>",
+        "DictionaryStringJsonObject": "JsonTypeInfo<Dictionary<String, JsonObject>>",
+        "Double": "JsonTypeInfo<Double>",
+        "DropdownOptionIdModel": "JsonTypeInfo<DropdownOptionId>",
+        "DropdownOptionModel": "JsonTypeInfo<DropdownOption>",
+        "DurationModel": "JsonTypeInfo<Duration>",
+        "EmailInListModel": "JsonTypeInfo<EmailInList>",
+        "EmergencyContactDtoModel": "JsonTypeInfo<EmergencyContactDto>",
+        "EventModel": "JsonTypeInfo<Event>",
+        "ExplorerMigratedModel": "JsonTypeInfo<ExplorerMigrated>",
+        "ExtendedBranchDtoModel": "JsonTypeInfo<ExtendedBranchDto>",
+        "ExtendedLocationDtoModel": "JsonTypeInfo<ExtendedLocationDto>",
+        "ExtendedSupplierDtoModel": "JsonTypeInfo<ExtendedSupplierDto>",
+        "ExternalLinkDtoModel": "JsonTypeInfo<ExternalLinkDto>",
+        "ExternalLinkModel": "JsonTypeInfo<ExternalLink>",
+        "FieldDefinitionResponseItemModel": "JsonTypeInfo<FieldDefinitionResponseItem>",
+        "FieldModel": "JsonTypeInfo<Field>",
+        "FileModel": "JsonTypeInfo<File>",
+        "FilterDtoModel": "JsonTypeInfo<FilterDto>",
+        "ForeignKeyOperationsModel": "JsonTypeInfo<ForeignKeyOperations>",
+        "FrontendAssetModel": "JsonTypeInfo<FrontendAsset>",
+        "FrontendCapabilityModel": "JsonTypeInfo<FrontendCapability>",
+        "FrontendFieldDefinitionModel": "JsonTypeInfo<FrontendFieldDefinition>",
+        "FrontendMetadataModel": "JsonTypeInfo<FrontendMetadata>",
+        "FullSearchlistDtoModel": "JsonTypeInfo<FullSearchlistDto>",
+        "GeneralEmailModel": "JsonTypeInfo<GeneralEmail>",
+        "GetSingleVisitorDtoLinksModel": "JsonTypeInfo<GetSingleVisitorDtoLinks>",
+        "GetSingleVisitorDtoModel": "JsonTypeInfo<GetSingleVisitorDto>",
+        "GetVisitorDtoModel": "JsonTypeInfo<GetVisitorDto>",
+        "GroupingModel": "JsonTypeInfo<Grouping>",
+        "GroupingSchemaModel": "JsonTypeInfo<GroupingSchema>",
+        "HALLinkModel": "JsonTypeInfo<HALLink>",
+        "HistoryItemCollectionModel": "JsonTypeInfo<HistoryItemCollection>",
+        "HistoryItemModel": "JsonTypeInfo<HistoryItem>",
+        "IdAndNameModel": "JsonTypeInfo<IdAndName>",
+        "IdModel": "JsonTypeInfo<Id>",
+        "IdOnlyModel": "JsonTypeInfo<IdOnly>",
+        "IdentificationDtoModel": "JsonTypeInfo<IdentificationDto>",
+        "ImageModel": "JsonTypeInfo<Image>",
+        "ImportPermissionsModel": "JsonTypeInfo<ImportPermissions>",
+        "IncidentActionModel": "JsonTypeInfo<IncidentAction>",
+        "IncidentArchivingReasonModel": "JsonTypeInfo<IncidentArchivingReason>",
+        "IncidentAssetModel": "JsonTypeInfo<IncidentAsset>",
+        "IncidentAttachmentModel": "JsonTypeInfo<IncidentAttachment>",
+        "IncidentBranchModel": "JsonTypeInfo<IncidentBranch>",
+        "IncidentCategoryModel": "JsonTypeInfo<IncidentCategory>",
+        "IncidentDurationModel": "JsonTypeInfo<IncidentDuration>",
+        "IncidentExternalLinkModel": "JsonTypeInfo<IncidentExternalLink>",
+        "IncidentLocationModel": "JsonTypeInfo<IncidentLocation>",
+        "IncidentMainIncidentModel": "JsonTypeInfo<IncidentMainIncident>",
+        "IncidentMajorCallObjectModel": "JsonTypeInfo<IncidentMajorCallObject>",
+        "IncidentModel": "JsonTypeInfo<Incident>",
+        "IncidentOperatorModel": "JsonTypeInfo<IncidentOperator>",
+        "IncidentOptionalFieldsModel": "JsonTypeInfo<IncidentOptionalFields>",
+        "IncidentPartialIncidentModel": "JsonTypeInfo<IncidentPartialIncident>",
+        "IncidentPriorityModel": "JsonTypeInfo<IncidentPriority>",
+        "IncidentProcessingStatusModel": "JsonTypeInfo<IncidentProcessingStatus>",
+        "IncidentProgresstrailCountModel": "JsonTypeInfo<IncidentProgresstrailCount>",
+        "IncidentSlaModel": "JsonTypeInfo<IncidentSla>",
+        "IncidentSubcategory2Model": "JsonTypeInfo<IncidentSubcategory2>",
+        "IncidentSubcategoryCategoryModel": "JsonTypeInfo<IncidentSubcategoryCategory>",
+        "IncidentSubcategoryModel": "JsonTypeInfo<IncidentSubcategory>",
+        "IncidentSupplierModel": "JsonTypeInfo<IncidentSupplier>",
+        "IncidentTimeRegistrationModel": "JsonTypeInfo<IncidentTimeRegistration>",
+        "InheritanceModel": "JsonTypeInfo<Inheritance>",
+        "InheritanceParentModel": "JsonTypeInfo<InheritanceParent>",
+        "Int32": "JsonTypeInfo<Int32>",
+        "Int64": "JsonTypeInfo<Int64>",
+        "JsonObject": "JsonTypeInfo<JsonObject>",
+        "KnowledgeBaseAttachmentModel": "JsonTypeInfo<KnowledgeBaseAttachment>",
+        "KnowledgeItemContentModel": "JsonTypeInfo<KnowledgeItemContent>",
+        "KnowledgeItemModel": "JsonTypeInfo<KnowledgeItem>",
+        "KnowledgeItemTranslationModel": "JsonTypeInfo<KnowledgeItemTranslation>",
+        "KnowledgeItemUrlsModel": "JsonTypeInfo<KnowledgeItemUrls>",
+        "KnowledgeItemVisibilityReadModel": "JsonTypeInfo<KnowledgeItemVisibilityRead>",
+        "LanguageDtoModel": "JsonTypeInfo<LanguageDto>",
+        "LinkDtoModel": "JsonTypeInfo<LinkDto>",
+        "LinkErrorModel": "JsonTypeInfo<LinkError>",
+        "LinkResponseModel": "JsonTypeInfo<LinkResponse>",
+        "LinkResultsModel": "JsonTypeInfo<LinkResults>",
+        "LinkStatisticsItemModel": "JsonTypeInfo<LinkStatisticsItem>",
+        "LinkWithPropertiesModel": "JsonTypeInfo<LinkWithProperties>",
+        "LinkedAssetModel": "JsonTypeInfo<LinkedAsset>",
+        "LinkedLocationBranchModel": "JsonTypeInfo<LinkedLocationBranch>",
+        "LinkedLocationModel": "JsonTypeInfo<LinkedLocation>",
+        "LinksModel": "JsonTypeInfo<Links>",
+        "ListAssetsAction": "JsonTypeInfo<List<AssetsAction>>",
+        "ListAssignedPermissionDtoV2": "JsonTypeInfo<List<AssignedPermissionDtoV2>>",
+        "ListCardType": "JsonTypeInfo<List<CardType>>",
+        "ListCategoryTranslation": "JsonTypeInfo<List<CategoryTranslation>>",
+        "ListCopyAssetResponse": "JsonTypeInfo<List<CopyAssetResponse>>",
+        "ListExternalLinkDto": "JsonTypeInfo<List<ExternalLinkDto>>",
+        "ListField": "JsonTypeInfo<List<Field>>",
+        "ListFile": "JsonTypeInfo<List<File>>",
+        "ListGetSingleVisitorDto": "JsonTypeInfo<List<GetSingleVisitorDto>>",
+        "ListHistoryItem": "JsonTypeInfo<List<HistoryItem>>",
+        "ListIdAndName": "JsonTypeInfo<List<IdAndName>>",
+        "ListIncidentExternalLink": "JsonTypeInfo<List<IncidentExternalLink>>",
+        "ListIncidentPartialIncident": "JsonTypeInfo<List<IncidentPartialIncident>>",
+        "ListLinkDto": "JsonTypeInfo<List<LinkDto>>",
+        "ListLinkError": "JsonTypeInfo<List<LinkError>>",
+        "ListLinkResponse": "JsonTypeInfo<List<LinkResponse>>",
+        "ListLinkedLocation": "JsonTypeInfo<List<LinkedLocation>>",
+        "ListLocationLink": "JsonTypeInfo<List<LocationLink>>",
+        "ListNameIdDto": "JsonTypeInfo<List<NameIdDto>>",
+        "ListNameIdPair": "JsonTypeInfo<List<NameIdPair>>",
+        "ListObjectDto": "JsonTypeInfo<List<ObjectDto>>",
+        "ListOccupancy": "JsonTypeInfo<List<Occupancy>>",
+        "ListOfOrderedItemsModel": "JsonTypeInfo<ListOfOrderedItems>",
+        "ListOfReservationsModel": "JsonTypeInfo<ListOfReservations>",
+        "ListOfReservationsSearchlistWithExternalLinkDto": "JsonTypeInfo<List<ReservationsSearchlistWithExternalLinkDto>>",
+        "ListOfVisitorsDtoLinksModel": "JsonTypeInfo<ListOfVisitorsDtoLinks>",
+        "ListOfVisitorsDtoModel": "JsonTypeInfo<ListOfVisitorsDto>",
+        "ListOperationalActivityWithAllFieldsLinkedAsset": "JsonTypeInfo<List<OperationalActivityWithAllFieldsLinkedAsset>>",
+        "ListOperationsManagementEmail": "JsonTypeInfo<List<OperationsManagementEmail>>",
+        "ListOrderedItem": "JsonTypeInfo<List<OrderedItem>>",
+        "ListParticipantDto": "JsonTypeInfo<List<ParticipantDto>>",
+        "ListPersonLink": "JsonTypeInfo<List<PersonLink>>",
+        "ListProcessingStatusPlanEntry": "JsonTypeInfo<List<ProcessingStatusPlanEntry>>",
+        "ListProcessingStatusTransition": "JsonTypeInfo<List<ProcessingStatusTransition>>",
+        "ListRequesterCategoryTranslation": "JsonTypeInfo<List<RequesterCategoryTranslation>>",
+        "ListRequesterModel": "JsonTypeInfo<ListRequester>",
+        "ListReservableAssetBranchDto": "JsonTypeInfo<List<ReservableAssetBranchDto>>",
+        "ListReservableForAsset": "JsonTypeInfo<List<ReservableForAsset>>",
+        "ListReservableForLocation": "JsonTypeInfo<List<ReservableForLocation>>",
+        "ListReservableIntervalDto": "JsonTypeInfo<List<ReservableIntervalDto>>",
+        "ListReservationDto": "JsonTypeInfo<List<ReservationDto>>",
+        "ListReservedFacility": "JsonTypeInfo<List<ReservedFacility>>",
+        "ListReservedService": "JsonTypeInfo<List<ReservedService>>",
+        "ListRoleConfigurationListItemDto": "JsonTypeInfo<List<RoleConfigurationListItemDto>>",
+        "ListRoleListItemDto": "JsonTypeInfo<List<RoleListItemDto>>",
+        "ListSimpleFunctionality": "JsonTypeInfo<List<SimpleFunctionality>>",
+        "ListString": "JsonTypeInfo<List<String>>",
+        "ListTemplateColumn": "JsonTypeInfo<List<TemplateColumn>>",
+        "ListTemplateTab": "JsonTypeInfo<List<TemplateTab>>",
+        "ListUnlinkError": "JsonTypeInfo<List<UnlinkError>>",
+        "ListWidget": "JsonTypeInfo<List<Widget>>",
+        "LocalizationModel": "JsonTypeInfo<Localization>",
+        "LocationDtoModel": "JsonTypeInfo<LocationDto>",
+        "LocationLinkModel": "JsonTypeInfo<LocationLink>",
+        "LookAndFeelModel": "JsonTypeInfo<LookAndFeel>",
+        "LookupEntryModel": "JsonTypeInfo<LookupEntry>",
+        "ManagerAuthorizableChangeActivityModel": "JsonTypeInfo<ManagerAuthorizableChangeActivity>",
+        "ManagerAuthorizableChangeActivityParentModel": "JsonTypeInfo<ManagerAuthorizableChangeActivityParent>",
+        "ManagerAuthorizableEntryModel": "JsonTypeInfo<ManagerAuthorizableEntry>",
+        "ManagerAuthorizableParentEntryModel": "JsonTypeInfo<ManagerAuthorizableParentEntry>",
+        "ManagerParticipationModel": "JsonTypeInfo<ManagerParticipation>",
+        "ManualTriggersResponseModel": "JsonTypeInfo<ManualTriggersResponse>",
+        "MemoEntryModel": "JsonTypeInfo<MemoEntry>",
+        "MemoHistoryModel": "JsonTypeInfo<MemoHistory>",
+        "MinimalIncidentModel": "JsonTypeInfo<MinimalIncident>",
+        "MinimalSimpleChangeDataModel": "JsonTypeInfo<MinimalSimpleChangeData>",
+        "ModifiedAssetResponseModel": "JsonTypeInfo<ModifiedAssetResponse>",
+        "NameIdDtoModel": "JsonTypeInfo<NameIdDto>",
+        "NameIdPairModel": "JsonTypeInfo<NameIdPair>",
+        "NameWrapperModel": "JsonTypeInfo<NameWrapper>",
+        "NullableBoolean": "JsonTypeInfo<Boolean?>",
+        "NullableDateTimeOffset": "JsonTypeInfo<DateTimeOffset?>",
+        "NullableDouble": "JsonTypeInfo<Double?>",
+        "NullableInt32": "JsonTypeInfo<Int32?>",
+        "NullableInt64": "JsonTypeInfo<Int64?>",
+        "ObjectDtoModel": "JsonTypeInfo<ObjectDto>",
+        "ObjectEnvelopeModel": "JsonTypeInfo<ObjectEnvelope>",
+        "ObjectModel": "JsonTypeInfo<Object>",
+        "OccupancyModel": "JsonTypeInfo<Occupancy>",
+        "OccupiedFacilityModel": "JsonTypeInfo<OccupiedFacility>",
+        "OperationalActivityActionResultModel": "JsonTypeInfo<OperationalActivityActionResult>",
+        "OperationalActivityEmailModel": "JsonTypeInfo<OperationalActivityEmail>",
+        "OperationalActivityModel": "JsonTypeInfo<OperationalActivity>",
+        "OperationalActivityNextInSeriesModel": "JsonTypeInfo<OperationalActivityNextInSeries>",
+        "OperationalActivityNextInSeriesResolvedModel": "JsonTypeInfo<OperationalActivityNextInSeriesResolved>",
+        "OperationalActivityNextInSeriesSkippedModel": "JsonTypeInfo<OperationalActivityNextInSeriesSkipped>",
+        "OperationalActivityWithAllFieldsAnomalyModel": "JsonTypeInfo<OperationalActivityWithAllFieldsAnomaly>",
+        "OperationalActivityWithAllFieldsArchivedModel": "JsonTypeInfo<OperationalActivityWithAllFieldsArchived>",
+        "OperationalActivityWithAllFieldsLinkedAssetModel": "JsonTypeInfo<OperationalActivityWithAllFieldsLinkedAsset>",
+        "OperationalActivityWithAllFieldsModel": "JsonTypeInfo<OperationalActivityWithAllFields>",
+        "OperationalActivityWithAllFieldsNextInSeriesModel": "JsonTypeInfo<OperationalActivityWithAllFieldsNextInSeries>",
+        "OperationalActivityWithAllFieldsNextInSeriesResolvedModel": "JsonTypeInfo<OperationalActivityWithAllFieldsNextInSeriesResolved>",
+        "OperationalActivityWithAllFieldsNextInSeriesSkippedModel": "JsonTypeInfo<OperationalActivityWithAllFieldsNextInSeriesSkipped>",
+        "OperationalActivityWithAllFieldsResolvedModel": "JsonTypeInfo<OperationalActivityWithAllFieldsResolved>",
+        "OperationalActivityWithAllFieldsSkippedModel": "JsonTypeInfo<OperationalActivityWithAllFieldsSkipped>",
+        "OperationsManagementAttachmentModel": "JsonTypeInfo<OperationsManagementAttachment>",
+        "OperationsManagementEmailModel": "JsonTypeInfo<OperationsManagementEmail>",
+        "OperationsManagementOperatorModel": "JsonTypeInfo<OperationsManagementOperator>",
+        "OperationsManagementSettingsModel": "JsonTypeInfo<OperationsManagementSettings>",
+        "OperationsManagementTimeRegistrationModel": "JsonTypeInfo<OperationsManagementTimeRegistration>",
+        "OperatorChangeDetailsCanceledCanceledByModel": "JsonTypeInfo<OperatorChangeDetailsCanceledCanceledBy>",
+        "OperatorChangeDetailsCanceledModel": "JsonTypeInfo<OperatorChangeDetailsCanceled>",
+        "OperatorChangeDetailsModel": "JsonTypeInfo<OperatorChangeDetails>",
+        "OperatorChangeEntryModel": "JsonTypeInfo<OperatorChangeEntry>",
+        "OperatorDtoModel": "JsonTypeInfo<OperatorDto>",
+        "OperatorGroupDtoModel": "JsonTypeInfo<OperatorGroupDto>",
+        "OperatorIdDtoModel": "JsonTypeInfo<OperatorIdDto>",
+        "OperatorProgressTrailEntryModel": "JsonTypeInfo<OperatorProgressTrailEntry>",
+        "OperatorSettingsDtoModel": "JsonTypeInfo<OperatorSettingsDto>",
+        "OptionalFieldsDtoModel": "JsonTypeInfo<OptionalFieldsDto>",
+        "OptionalFieldsReadDtoModel": "JsonTypeInfo<OptionalFieldsReadDto>",
+        "OptionalFieldsSearchlist1Model": "JsonTypeInfo<OptionalFieldsSearchlist1>",
+        "OptionalFieldsSearchlist2Model": "JsonTypeInfo<OptionalFieldsSearchlist2>",
+        "OptionalFieldsSearchlist3Model": "JsonTypeInfo<OptionalFieldsSearchlist3>",
+        "OptionalFieldsSearchlist4Model": "JsonTypeInfo<OptionalFieldsSearchlist4>",
+        "OptionalFieldsSearchlist5Model": "JsonTypeInfo<OptionalFieldsSearchlist5>",
+        "OptionalFieldsTabModel": "JsonTypeInfo<OptionalFieldsTab>",
+        "Options": "JsonSerializerOptions",
+        "OrderedItemModel": "JsonTypeInfo<OrderedItem>",
+        "OrderedItemResultDtoModel": "JsonTypeInfo<OrderedItemResultDto>",
+        "ParticipantDtoModel": "JsonTypeInfo<ParticipantDto>",
+        "ParticipantsDtoModel": "JsonTypeInfo<ParticipantsDto>",
+        "PersonContractV2DtoModel": "JsonTypeInfo<PersonContractV2Dto>",
+        "PersonDtoModel": "JsonTypeInfo<PersonDto>",
+        "PersonGroupModel": "JsonTypeInfo<PersonGroup>",
+        "PersonGroupV2DtoModel": "JsonTypeInfo<PersonGroupV2Dto>",
+        "PersonLinkModel": "JsonTypeInfo<PersonLink>",
+        "PersonModel": "JsonTypeInfo<Person>",
+        "PersonPrivateDetailsV2DtoModel": "JsonTypeInfo<PersonPrivateDetailsV2Dto>",
+        "PersonV2DtoLanguageModel": "JsonTypeInfo<PersonV2DtoLanguage>",
+        "PersonV2DtoModel": "JsonTypeInfo<PersonV2Dto>",
+        "PossibleStatusValuesModel": "JsonTypeInfo<PossibleStatusValues>",
+        "PriorityFirstLineDurationModel": "JsonTypeInfo<PriorityFirstLineDuration>",
+        "PriorityModel": "JsonTypeInfo<Priority>",
+        "PrioritySecondLineDurationModel": "JsonTypeInfo<PrioritySecondLineDuration>",
+        "PrivateContactDetailsDtoModel": "JsonTypeInfo<PrivateContactDetailsDto>",
+        "ProcessingStatusModel": "JsonTypeInfo<ProcessingStatus>",
+        "ProcessingStatusPlanEntryModel": "JsonTypeInfo<ProcessingStatusPlanEntry>",
+        "ProcessingStatusTransitionModel": "JsonTypeInfo<ProcessingStatusTransition>",
+        "ProductVersionModel": "JsonTypeInfo<ProductVersion>",
+        "ProgressTrailModel": "JsonTypeInfo<ProgressTrail>",
+        "PublicProgressTrailEntryModel": "JsonTypeInfo<PublicProgressTrailEntry>",
+        "ReferenceModel": "JsonTypeInfo<Reference>",
+        "ReportingRoleDtoModel": "JsonTypeInfo<ReportingRoleDto>",
+        "RequestEntryModel": "JsonTypeInfo<RequestEntry>",
+        "RequestModel": "JsonTypeInfo<Request>",
+        "RequestedChangeEntryModel": "JsonTypeInfo<RequestedChangeEntry>",
+        "RequesterBranchDtoModel": "JsonTypeInfo<RequesterBranchDto>",
+        "RequesterBranchModel": "JsonTypeInfo<RequesterBranch>",
+        "RequesterBranchV2DtoModel": "JsonTypeInfo<RequesterBranchV2Dto>",
+        "RequesterCallerModel": "JsonTypeInfo<RequesterCaller>",
+        "RequesterCategoryModel": "JsonTypeInfo<RequesterCategory>",
+        "RequesterCategoryModulesModel": "JsonTypeInfo<RequesterCategoryModules>",
+        "RequesterCategoryParentModel": "JsonTypeInfo<RequesterCategoryParent>",
+        "RequesterCategoryTranslationModel": "JsonTypeInfo<RequesterCategoryTranslation>",
+        "RequesterImageModel": "JsonTypeInfo<RequesterImage>",
+        "RequesterIncidentAssetModel": "JsonTypeInfo<RequesterIncidentAsset>",
+        "RequesterIncidentCategoryModel": "JsonTypeInfo<RequesterIncidentCategory>",
+        "RequesterIncidentDurationModel": "JsonTypeInfo<RequesterIncidentDuration>",
+        "RequesterIncidentLocationModel": "JsonTypeInfo<RequesterIncidentLocation>",
+        "RequesterIncidentModel": "JsonTypeInfo<RequesterIncident>",
+        "RequesterIncidentPriorityModel": "JsonTypeInfo<RequesterIncidentPriority>",
+        "RequesterIncidentProcessingStatusModel": "JsonTypeInfo<RequesterIncidentProcessingStatus>",
+        "RequesterIncidentProgresstrailCountModel": "JsonTypeInfo<RequesterIncidentProgresstrailCount>",
+        "RequesterIncidentSubcategoryModel": "JsonTypeInfo<RequesterIncidentSubcategory>",
+        "RequesterLocationDtoModel": "JsonTypeInfo<RequesterLocationDto>",
+        "RequesterModel": "JsonTypeInfo<Requester>",
+        "RequesterObjectModel": "JsonTypeInfo<RequesterObject>",
+        "RequesterPersonV2DtoModel": "JsonTypeInfo<RequesterPersonV2Dto>",
+        "ReservableAssetAssignmentsModel": "JsonTypeInfo<ReservableAssetAssignments>",
+        "ReservableAssetBranchDtoModel": "JsonTypeInfo<ReservableAssetBranchDto>",
+        "ReservableAssetDtoModel": "JsonTypeInfo<ReservableAssetDto>",
+        "ReservableAssetIntervalDtoModel": "JsonTypeInfo<ReservableAssetIntervalDto>",
+        "ReservableAssetLocationDtoModel": "JsonTypeInfo<ReservableAssetLocationDto>",
+        "ReservableForAssetModel": "JsonTypeInfo<ReservableForAsset>",
+        "ReservableForLocationModel": "JsonTypeInfo<ReservableForLocation>",
+        "ReservableIntervalDtoModel": "JsonTypeInfo<ReservableIntervalDto>",
+        "ReservableLocationIntervalDtoModel": "JsonTypeInfo<ReservableLocationIntervalDto>",
+        "ReservableServiceDtoModel": "JsonTypeInfo<ReservableServiceDto>",
+        "ReservationDocumentDtoModel": "JsonTypeInfo<ReservationDocumentDto>",
+        "ReservationDtoModel": "JsonTypeInfo<ReservationDto>",
+        "ReservationsBranchModel": "JsonTypeInfo<ReservationsBranch>",
+        "ReservationsLocationModel": "JsonTypeInfo<ReservationsLocation>",
+        "ReservationsOperatorModel": "JsonTypeInfo<ReservationsOperator>",
+        "ReservationsSearchlistDtoModel": "JsonTypeInfo<ReservationsSearchlistDto>",
+        "ReservationsSearchlistWithExternalLinkDtoModel": "JsonTypeInfo<ReservationsSearchlistWithExternalLinkDto>",
+        "ReservedAssetModel": "JsonTypeInfo<ReservedAsset>",
+        "ReservedFacilityModel": "JsonTypeInfo<ReservedFacility>",
+        "ReservedLocationModel": "JsonTypeInfo<ReservedLocation>",
+        "ReservedObjectModel": "JsonTypeInfo<ReservedObject>",
+        "ReservedServiceModel": "JsonTypeInfo<ReservedService>",
+        "RoleConfigurationListItemDtoLinksModel": "JsonTypeInfo<RoleConfigurationListItemDtoLinks>",
+        "RoleConfigurationListItemDtoModel": "JsonTypeInfo<RoleConfigurationListItemDto>",
+        "RoleConfigurationListResultDtoEmbeddedModel": "JsonTypeInfo<RoleConfigurationListResultDtoEmbedded>",
+        "RoleConfigurationListResultDtoLinksModel": "JsonTypeInfo<RoleConfigurationListResultDtoLinks>",
+        "RoleConfigurationListResultDtoModel": "JsonTypeInfo<RoleConfigurationListResultDto>",
+        "RoleConfigurationResultDtoV2LinksModel": "JsonTypeInfo<RoleConfigurationResultDtoV2Links>",
+        "RoleConfigurationResultDtoV2Model": "JsonTypeInfo<RoleConfigurationResultDtoV2>",
+        "RoleLinksModel": "JsonTypeInfo<RoleLinks>",
+        "RoleListEmbeddedModel": "JsonTypeInfo<RoleListEmbedded>",
+        "RoleListItemDtoModel": "JsonTypeInfo<RoleListItemDto>",
+        "RoleListLinksModel": "JsonTypeInfo<RoleListLinks>",
+        "RoleListResultDtoModel": "JsonTypeInfo<RoleListResultDto>",
+        "RoleResultDtoModel": "JsonTypeInfo<RoleResultDto>",
+        "RoleResultLinksModel": "JsonTypeInfo<RoleResultLinks>",
+        "RoomAreaDtoModel": "JsonTypeInfo<RoomAreaDto>",
+        "RoomFinishingDtoModel": "JsonTypeInfo<RoomFinishingDto>",
+        "RoomReservationManagementDtoModel": "JsonTypeInfo<RoomReservationManagementDto>",
+        "SchemasModel": "JsonTypeInfo<Schemas>",
+        "SearchModel": "JsonTypeInfo<Search>",
+        "SearchlistModel": "JsonTypeInfo<Searchlist>",
+        "SeriesDtoModel": "JsonTypeInfo<SeriesDto>",
+        "SeriesModel": "JsonTypeInfo<Series>",
+        "ServiceDetailsDtoModel": "JsonTypeInfo<ServiceDetailsDto>",
+        "ServiceListEntryDtoModel": "JsonTypeInfo<ServiceListEntryDto>",
+        "SimpleAvatarDtoModel": "JsonTypeInfo<SimpleAvatarDto>",
+        "SimpleChangeDataModel": "JsonTypeInfo<SimpleChangeData>",
+        "SimpleFunctionalityModel": "JsonTypeInfo<SimpleFunctionality>",
+        "SlaServiceModel": "JsonTypeInfo<SlaService>",
+        "SmallSupplierContactDtoModel": "JsonTypeInfo<SmallSupplierContactDto>",
+        "SmallSupplierDtoModel": "JsonTypeInfo<SmallSupplierDto>",
+        "StockQuantitiesItemModel": "JsonTypeInfo<StockQuantitiesItem>",
+        "String": "JsonTypeInfo<String>",
+        "SupplierContactDtoModel": "JsonTypeInfo<SupplierContactDto>",
+        "SupplierDtoModel": "JsonTypeInfo<SupplierDto>",
+        "TemplateAutonumberingModel": "JsonTypeInfo<TemplateAutonumbering>",
+        "TemplateColumnModel": "JsonTypeInfo<TemplateColumn>",
+        "TemplateIconModel": "JsonTypeInfo<TemplateIcon>",
+        "TemplateSettingsModel": "JsonTypeInfo<TemplateSettings>",
+        "TemplateTabModel": "JsonTypeInfo<TemplateTab>",
+        "TimeRegistrationEntryModel": "JsonTypeInfo<TimeRegistrationEntry>",
+        "TimeRegistrationParentModel": "JsonTypeInfo<TimeRegistrationParent>",
+        "TimeSpentModel": "JsonTypeInfo<TimeSpent>",
+        "TransitionPerformerModel": "JsonTypeInfo<TransitionPerformer>",
+        "TravelAllowanceDtoModel": "JsonTypeInfo<TravelAllowanceDto>",
+        "TypelessLinkDtoModel": "JsonTypeInfo<TypelessLinkDto>",
+        "TypesModel": "JsonTypeInfo<Types>",
+        "UnlinkErrorModel": "JsonTypeInfo<UnlinkError>",
+        "UnlinkResponseModel": "JsonTypeInfo<UnlinkResponse>",
+        "UploadResponseModel": "JsonTypeInfo<UploadResponse>",
+        "UploaderDtoModel": "JsonTypeInfo<UploaderDto>",
+        "VersionModel": "JsonTypeInfo<Version>",
+        "VisitDtoModel": "JsonTypeInfo<VisitDto>",
+        "VisitorsSearchlistWithExternalLinkDtoModel": "JsonTypeInfo<VisitorsSearchlistWithExternalLinkDto>",
+        "WidgetModel": "JsonTypeInfo<Widget>"
+      }
+    },
+    "TemplateAutonumbering": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Enabled": "Boolean?",
+        "MinLength": "Int32?",
+        "Prefix": "String",
+        "StartIndex": "Int32?"
+      }
+    },
+    "TemplateColumn": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Size": "String",
+        "Widgets": "List<Widget>"
+      }
+    },
+    "TemplateIcon": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "Url16": "String",
+        "Url32": "String"
+      }
+    },
+    "TemplateSettings": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "VisibleOnSSP": "Boolean?"
+      }
+    },
+    "TemplateTab": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Columns": "List<TemplateColumn>",
+        "ResourceKey": "String"
+      }
+    },
+    "TimeRegistrationEntry": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "EntryDate": "DateTimeOffset?",
+        "Note": "String",
+        "Operator": "NameIdPair",
+        "OperatorGroup": "NameIdPair",
+        "Reason": "NameIdPair",
+        "TimeSpent": "Int64?"
+      }
+    },
+    "TimeRegistrationParent": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Status": "JsonObject"
+      }
+    },
+    "TimeSpent": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "CreationDate": "DateTimeOffset?",
+        "EntryDate": "DateTimeOffset?",
+        "Id": "String",
+        "Notes": "String",
+        "Operator": "Searchlist",
+        "OperatorGroup": "Searchlist",
+        "Reason": "Searchlist",
+        "Status": "Double?",
+        "TimeSpentValue": "Int64?"
+      }
+    },
+    "TransitionPerformer": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String",
+        "Name": "String",
+        "Type": "String"
+      }
+    },
+    "TravelAllowanceDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "HasTravelAllowance": "Boolean?",
+        "TravelAllowanceAmount": "Double?",
+        "TypeOfAllowance": "ReservationsSearchlistDto",
+        "WorkDistance": "Int32?"
+      }
+    },
+    "TypelessLinkDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Href": "String"
+      }
+    },
+    "Types": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "UnlinkError": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ErrorCode": "String",
+        "Id": "String"
+      }
+    },
+    "UnlinkResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Successful": "List<String>",
+        "Summary": "String"
+      }
+    },
+    "UploadResponse": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "DataSet": "List<File>"
+      }
+    },
+    "UploaderDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Id": "String"
+      }
+    },
+    "Version": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "VersionValue": "String"
+      }
+    },
+    "VisitDto": {
+      "properties": {
+        "ActualArrival": "DateTimeOffset?",
+        "ActualDeparture": "DateTimeOffset?",
+        "AdditionalProperties": "JsonObject",
+        "ArrivalStatus": "String",
+        "CancellationDate": "DateTimeOffset?",
+        "ExpectedArrival": "DateTimeOffset?",
+        "ExpectedDeparture": "DateTimeOffset?",
+        "Reason": "String"
+      }
+    },
+    "VisitorsSearchlistWithExternalLinkDto": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "Archived": "Boolean?",
+        "ExternalLink": "ExternalLinkDto",
+        "Id": "String",
+        "Name": "String"
+      }
+    },
+    "Widget": {
+      "properties": {
+        "AdditionalProperties": "JsonObject",
+        "ResourceKey": "String",
+        "Title": "String"
+      }
+    }
   }
 }
