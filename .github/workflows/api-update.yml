@@ -16,8 +16,7 @@ concurrency:
 
 jobs:
   update:
-    uses: FosteIT/FosRest/.github/workflows/family-update.yml@v0.3.1
+    uses: FosteIT/FosRest/.github/workflows/family-update.yml@66fbf731242b189a174173bea7342924ec4ca55c   # FosRest csharp-rebuild after v0.3.1: the family workflows' fixes
     with:
-      product: ./product.json   # FosRest v0.3.1 needs the ./ (fixed after it)
       fetch: ./Get-TOPdeskApis.ps1 -Force
       tests: ./tests/Test-FosTOPdeskWrites.ps1
