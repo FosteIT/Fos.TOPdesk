@@ -1,0 +1,157 @@
+@page "/"
+@page "/customers/{Customer}"
+@rendermode InteractiveServer
+@implements IDisposable
+@inject IFosRestClientFactory<TOPdeskClient> TOPdesk
+@inject CustomerDirectory Customers
+
+<PageTitle>@(_one?.DisplayName ?? "All customers") - open incidents</PageTitle>
+
+@if (Customer is not null && _one is null)
+{
+    <p class="error">There is no customer '@Customer'.</p>
+}
+else
+{
+    <h1>Open incidents@(_one is null ? ", every customer" : $" at {_one.DisplayName}")</h1>
+    <div class="customers @(_one is null ? "" : "one")">
+        @foreach (var view in _views)
+        {
+            <section>
+                @if (_one is null)
+                {
+                    <h2><a href="@($"customers/{view.Customer.Name}")">@view.Customer.DisplayName</a></h2>
+                }
+                @if (view.Loading)
+                {
+                    <p class="muted">Loading...</p>
+                }
+                else if (view.Error is not null)
+                {
+                    <p class="error">@view.Error</p>
+                }
+                else if (view.Incidents.Count == 0)
+                {
+                    <p class="muted">No open incidents.</p>
+                }
+                else
+                {
+                    <table>
+                        <thead><tr><th>Number</th><th>Subject</th><th>Caller</th>@if (_one is not null) {<th>Status</th><th>Priority</th>}<th>Created</th></tr></thead>
+                        <tbody>
+                            @foreach (var incident in view.Incidents)
+                            {
+                                <tr class="@(incident.Id == _selected?.Id ? "selected" : "")" @onclick="() => ShowAsync(view.Customer, incident.Id)">
+                                    <td>@incident.Number</td>
+                                    <td>@incident.BriefDescription</td>
+                                    <td>@incident.Caller?.DynamicName</td>
+                                    @if (_one is not null)
+                                    {
+                                        <td>@incident.ProcessingStatus?.Name</td>
+                                        <td>@incident.Priority?.Name</td>
+                                    }
+                                    <td>@incident.CreationDate?.ToLocalTime().ToString("g")</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+            </section>
+        }
+    </div>
+
+    @if (_selected is not null)
+    {
+        <aside>
+            <h2>@_selected.Number <small>@_selectedCustomer?.DisplayName</small></h2>
+            <p>@_selected.BriefDescription</p>
+            <dl>
+                <dt>Caller</dt><dd>@_selected.Caller?.DynamicName</dd>
+                <dt>Status</dt><dd>@_selected.ProcessingStatus?.Name</dd>
+                <dt>Priority</dt><dd>@_selected.Priority?.Name</dd>
+                <dt>Operator</dt><dd>@_selected.Operator?.Name</dd>
+                <dt>Target date</dt><dd>@_selected.TargetDate?.ToLocalTime().ToString("g")</dd>
+            </dl>
+        </aside>
+    }
+    else if (_detailError is not null)
+    {
+        <p class="error">@_detailError</p>
+    }
+}
+
+@code {
+    /// <summary>The customer in the URL; none for all of them.</summary>
+    [Parameter] public string? Customer { get; set; }
+
+    private sealed class CustomerView(Customer customer)
+    {
+        public Customer Customer { get; } = customer;
+        public List<Incident> Incidents { get; } = [];
+        public bool Loading { get; set; } = true;
+        public string? Error { get; set; }
+    }
+
+    private Customer? _one;
+    private List<CustomerView> _views = [];
+    private Incident? _selected;
+    private Customer? _selectedCustomer;
+    private string? _detailError;
+    private CancellationTokenSource? _loading;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        // A new URL: whatever the last one was still loading is no longer wanted.
+        _loading?.Cancel();
+        _loading?.Dispose();
+        _loading = new CancellationTokenSource();
+        (_selected, _selectedCustomer, _detailError) = (null, null, null);
+
+        _one = Customer is null ? null : Customers.Find(Customer);
+        var customers = Customer is null ? Customers.All : _one is null ? [] : [_one];
+        _views = customers.Select(c => new CustomerView(c)).ToList();
+        // Every customer at once, each from its own TOPdesk: one failing doesn't hold up or break the others.
+        await Task.WhenAll(_views.Select(v => LoadAsync(v, max: _one is null ? 5 : 25, _loading.Token)));
+    }
+
+    private async Task LoadAsync(CustomerView view, int max, CancellationToken cancellationToken)
+    {
+        try
+        {
+            var query = new TOPdeskIncidentListQuery { Query = "closed==false", PageSize = 10 };
+            await foreach (var incident in TOPdesk.For(view.Customer.Name).Incident.ListAsync(query, cancellationToken: cancellationToken))
+            {
+                view.Incidents.Add(incident);
+                if (view.Incidents.Count >= max) break; // the list pages on by itself; stop when there are enough
+            }
+        }
+        catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) { }
+        catch (FosRestException ex)
+        {
+            view.Error = ex.Message;
+        }
+        finally
+        {
+            view.Loading = false;
+        }
+    }
+
+    private async Task ShowAsync(Customer customer, string? id)
+    {
+        if (id is null || _loading is null) return;
+        try
+        {
+            (_selected, _selectedCustomer, _detailError) = (await TOPdesk.For(customer.Name).Incident.GetAsync(id, cancellationToken: _loading.Token), customer, null);
+        }
+        catch (FosRestException ex)
+        {
+            (_selected, _detailError) = (null, ex.Message);
+        }
+    }
+
+    public void Dispose()
+    {
+        _loading?.Cancel();
+        _loading?.Dispose();
+    }
+}

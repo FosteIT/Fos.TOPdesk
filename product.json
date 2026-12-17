@@ -1,0 +1,66 @@
+{
+  // TOPdesk: every REST API developers.topdesk.com lists, from its OpenAPI descriptions - Get-TOPdeskApis.ps1 downloads
+  // the newest of each into api-docs/specs/ (not the GraphQL or OData ones). Every verb the specs support: Get, and the
+  // writes - New, Set, Remove and the operation cmdlets. Writes change real data; they have been tested on a fake TOPdesk only.
+  // Every customer has their own host, so the engine has none: Connect-FosTOPdesk -BaseUrl https://yourcompany.topdesk.net
+  // -Credential (operator login name + an application password).
+  "name": "TOPdesk",
+  "version": "0.1.0",
+  // TOPdesk's API terms ask an application to say, where its users see it, what it is for and that it "is developed
+  // with the TOPdesk API" (docs/topdesk-api-terms.md). The description is the module's and the package's: Get-Module
+  // and the PowerShell Gallery show it.
+  "description": "PowerShell cmdlets and a .NET client to work with your TOPdesk's data - incidents, changes, persons, operators, assets, reservations and more - from scripts and applications. Fos.TOPdesk is developed with the TOPdesk API. It is not made, endorsed or supported by TOPdesk.",
+  "projectUri": "https://github.com/FosteIT/Fos.TOPdesk",
+  "licenseUri": "https://github.com/FosteIT/Fos.TOPdesk/blob/main/LICENSE",
+  "releaseNotes": "https://github.com/FosteIT/Fos.TOPdesk/blob/main/CHANGELOG.md",
+  "tags": ["TOPdesk", "ITSM", "ServiceDesk", "Helpdesk", "ESM"],
+  // The cmdlets' objects have the models' PascalCase names (operator.name is Operator.Name - PowerShell ignores case, so
+  // both work) and each model is a class of the module: tab completion offers (Get-FosTOPdeskIncident).Operator.Name
+  // before anything runs. A property the spec doesn't describe keeps TOPdesk's name.
+  "propertyNames": "PascalCase",
+  "engine": {
+    "name": "TOPdesk",
+    "baseUrl": "https://{topdesk_host}",
+    "authScheme": "Basic",
+    "authHeaderValueTemplate": "Basic {0}",
+    // Lists are bare arrays or wrapped in results/item/dataSet. The next page comes as a body link (next), a header
+    // (incidents' X-Next-Page-Url), or - a 206 with neither - by raising the operation's offset parameter (below).
+    "itemsPaths": ["results", "item", "dataSet"],
+    "nextLinkPath": ["next"],
+    "nextLinkHeaderName": "X-Next-Page-Url",
+    "errorMessagePath": ["message"]
+  },
+  "sources": [
+    {
+      "kind": "SwaggerTopLevel",
+      "spec": "api-docs/specs/*",
+      "convention": "Rest",
+      "scopeTokens": [],
+      "itemPathPatterns": ["{list}/id/{id}"],
+      "serverUrl": "PathOnly",
+      "offsetParameters": ["pageStart", "start"],
+      // Children of an item too: Get-FosTOPdeskIncidentAction -IncidentId <id>, and lookups like
+      // Get-FosTOPdeskPersonContract -PersonId <id>.
+      "nestedResources": true,
+      // Every other write as a cmdlet of its own - Invoke-FosTOPdeskIncidentArchive, New-FosTOPdeskIncidentAttachment,
+      // Approve-FosTOPdeskReservation, ...
+      "operationCmdlets": true,
+      // Typed models for the .NET client from the answers' schemas: client.Incident.GetAsync(id) returns an Incident
+      // (GetJsonAsync the JSON). The cmdlets return the JSON as PowerShell objects either way.
+      "models": true,
+      // Sign-in plumbing, not data: the old session-token login, logout and OAuth discovery.
+      "exclude": ["/login/**", "/logout", "/.well-known/**", "/services/oauth/**", "/oauth/**"],
+      // Files: downloads, images and pictures answer with bytes, though their specs say */*. Each is a cmdlet with
+      // -OutFile: Get-FosTOPdeskIncidentAttachmentDownload -IncidentId <id> -AttachmentId <id> -OutFile .
+      "fileAnswers": ["/**/download", "/**/images/*", "/picture/*"],
+      "module": "Fos.TOPdesk",
+      "noun": "TOPdesk{Parent}{Singular}",
+      // A noun two APIs produce gets the API's name: TOPdeskSupportingFilesPerson, ...
+      "collisionNoun": "TOPdesk{Service}{Parent}{Singular}",
+      // Not /assets/{assetId} by another key, but a list of its own: the assets made from an asset template.
+      "nouns": { "/assets/templateId/{templateId}": "TOPdeskAssetTemplateAsset" },
+      "area": "API/{Service}",
+      "docsUrl": "https://developers.topdesk.com/explorer/?page={Service}"
+    }
+  ]
+}

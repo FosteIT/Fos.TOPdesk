@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!--
+    A Blazor Server app on the generated Fos.TOPdesk client: open incidents of every customer, each its own TOPdesk
+    and API account. Build the client first (../../build.ps1). FosRest's DI extensions come from the FosRest checkout
+    beside this repository when there is one (as for fosrest.ps1), else from nuget.org.
+    In Development it runs against fake TOPdesks it serves itself (FakeTOPdesk.cs) - never a real one.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Fos.TOPdesk.BlazorSample</RootNamespace>
+    <!-- The generated client; -p:TOPdeskClientProject=... for a build elsewhere. -->
+    <TOPdeskClientProject Condition="'$(TOPdeskClientProject)' == ''">$(MSBuildThisFileDirectory)..\..\out\src\Fos.TOPdesk\Fos.TOPdesk\Fos.TOPdesk.csproj</TOPdeskClientProject>
+    <FosRestSource Condition="'$(FosRestSource)' == ''">$(MSBuildThisFileDirectory)..\..\..\FosRest\src</FosRestSource>
+    <!-- The same engine the client was built against: the checkout's projects, or (FOSREST_ROOT=tool, or no checkout)
+         the packages of the fosrest version .config/dotnet-tools.json pins. -->
+    <UseFosRestSource Condition="'$(FOSREST_ROOT)' != 'tool' And Exists('$(FosRestSource)\FosRest.Extensions.DependencyInjection')">true</UseFosRestSource>
+    <FosRestVersion Condition="'$(FosRestVersion)' == ''">0.3.0</FosRestVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="$(TOPdeskClientProject)" />
+    <ProjectReference Include="$(FosRestSource)\FosRest.Extensions.DependencyInjection\FosRest.Extensions.DependencyInjection.csproj" Condition="'$(UseFosRestSource)' == 'true'" />
+    <PackageReference Include="FosRest.Extensions.DependencyInjection" Version="$(FosRestVersion)" Condition="'$(UseFosRestSource)' != 'true'" />
+  </ItemGroup>
+
+  <Target Name="CheckTOPdeskClient" BeforeTargets="ResolveProjectReferences" Condition="!Exists('$(TOPdeskClientProject)')">
+    <Error Text="The Fos.TOPdesk client isn't built yet: run ..\..\build.ps1 first (looked for $(TOPdeskClientProject))." />
+  </Target>
+</Project>

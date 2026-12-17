@@ -1,0 +1,84 @@
+{
+  "specs": [
+    {
+      "file": "api-docs/specs/access-roles.json",
+      "version": "SaaS",
+      "hash": "sha256:6c6b21567a46097fc1e12ced348c02bd5a636c6af96d7ff32e1ae361d0a64283"
+    },
+    {
+      "file": "api-docs/specs/assets.json",
+      "version": "v1.91.3",
+      "hash": "sha256:de83af64feede4ddbe036d482683142f8e2055f650b2257b1e5bedd8ab5f1b9d"
+    },
+    {
+      "file": "api-docs/specs/change.yaml",
+      "version": "1.42.0",
+      "hash": "sha256:828b20e4a6894252ae8281d3083a80d9893a06036cc1b866b54ea3b47cbb72f3"
+    },
+    {
+      "file": "api-docs/specs/custom-action-support.json",
+      "version": "SaaS",
+      "hash": "sha256:0dee843f199e6991a1d10ddf8fe8b0de781953887fb13385c8e7a2dac2c63e85"
+    },
+    {
+      "file": "api-docs/specs/general.yaml",
+      "version": "1.2.0",
+      "hash": "sha256:b9c29079d69d720c5502a6dab9c4b87c480c267751891a21f9a7eec5df1191c9"
+    },
+    {
+      "file": "api-docs/specs/incident.yaml",
+      "version": "4.2.10",
+      "hash": "sha256:11a459c935447fc84e7029c0bb24393ad133bcad9470c8ee60a151323b795ee6"
+    },
+    {
+      "file": "api-docs/specs/knowledge-base.json",
+      "version": "knowledge-base-before-migration",
+      "hash": "sha256:4b16ff4d19655ca9b721770c2ce99461c734ca2019bba8600e7856a0c86094d2"
+    },
+    {
+      "file": "api-docs/specs/lookandfeel.json",
+      "version": "1.0.0",
+      "hash": "sha256:2babbb4b933efbfd538c130b9d1a7f7cfd4605904f468cc180ee50c14a301d0a"
+    },
+    {
+      "file": "api-docs/specs/oauth.yaml",
+      "version": "1.0",
+      "hash": "sha256:734960d831995c1c10378a6b7da5cf17208f97c9ac056cb8b2c83a94da54d45c"
+    },
+    {
+      "file": "api-docs/specs/operations-management.yaml",
+      "version": "v1.10.1",
+      "hash": "sha256:0540ce05860b970000d137b7d1044b68c8e5522ebb11235274869144fa80d172"
+    },
+    {
+      "file": "api-docs/specs/reservations.json",
+      "version": "2.1.0",
+      "hash": "sha256:08f158b07272504d1f2ae135e430c627d669304ead247030d694c30d94d4be08"
+    },
+    {
+      "file": "api-docs/specs/services.yaml",
+      "version": "1.4.0",
+      "hash": "sha256:7e2269470f36839726cedfbcf248edc332094732cf3b0a5a084874a2b3620e2f"
+    },
+    {
+      "file": "api-docs/specs/settings.yaml",
+      "version": "1.1.0",
+      "hash": "sha256:7eb21cfbfeda2f4a64f19644c5ed292174efa45b67a7ff6277bbd3378390786f"
+    },
+    {
+      "file": "api-docs/specs/supporting-files.yaml",
+      "version": "2.7.12",
+      "hash": "sha256:6307c1b9ba8146f217e2306c0dc7793c710be876eb804a29907fb02dc67b8faa"
+    },
+    {
+      "file": "api-docs/specs/task-notifications.yaml",
+      "version": "1.0.0",
+      "hash": "sha256:6183f030dccfd25ee0facedbcda96cbd64a052a54dd36d5c8d7ad199cf486d45"
+    },
+    {
+      "file": "api-docs/specs/visitors.json",
+      "version": "1.2.0",
+      "hash": "sha256:ec0d8687db5e28b12f19bb0dab87f24b22096ae77c7fd1bf991839e4f5bbc9c1"
+    }
+  ]
+}

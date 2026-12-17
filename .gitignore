@@ -1,0 +1,16 @@
+# What build.ps1 makes, and makes again on every run: the module, client and resource configs (out/), and TOPdesk's
+# OpenAPI descriptions (api-docs/). The descriptions are TOPdesk's: they are downloaded from developers.topdesk.com
+# for each build and never committed or redistributed here (docs/topdesk-api-terms.md).
+out/
+api-docs/
+
+# .NET build output (the sample)
+bin/
+obj/
+*.nupkg
+
+# Editors
+.vs/
+.idea/
+.vscode/*
+!.vscode/extensions.json

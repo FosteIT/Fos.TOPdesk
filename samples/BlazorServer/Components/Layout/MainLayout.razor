@@ -1,0 +1,14 @@
+@inherits LayoutComponentBase
+@inject CustomerDirectory Customers
+
+<header>
+    <strong>TOPdesk incidents</strong>
+    <nav>
+        <NavLink href="" Match="NavLinkMatch.All">All customers</NavLink>
+        @foreach (var customer in Customers.All)
+        {
+            <NavLink href="@($"customers/{customer.Name}")">@customer.DisplayName</NavLink>
+        }
+    </nav>
+</header>
+<main>@Body</main>
